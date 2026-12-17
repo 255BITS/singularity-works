@@ -2,6 +2,8 @@
 
 A peaceful mining game about compound growth, a hungry shoggoth, and the day your pick starts looking back at you. A single-player mod for [Horizon](https://github.com/horizon-rust/horizon) by **255BITS**.
 
+**[Play Shoggothcraft in your browser](https://255bits.github.io/shoggothcraft/)** for the standalone Odin edition with original blocks, local saves and the same hungry smile. [Source and offline downloads](https://github.com/255BITS/shoggothcraft).
+
 [Download 1.6.0](https://github.com/255BITS/singularity-works/releases/download/v1.6.0/Singularity-Works-1.6.0.zip) · [Watch the 89-second trailer](https://github.com/255BITS/singularity-works/releases/download/v1.6.0/Singularity-Works-1.6.0-Tendrils.mp4) · [Playtest](../playtest/REPORT.md) · [All files and checksums](https://github.com/255BITS/singularity-works/releases/tag/v1.6.0)
 
 ![A living drill breaking apart the Garden](../playtest/tendrils/StrikeBolt.jpg)
