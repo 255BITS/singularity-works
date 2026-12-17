@@ -1,0 +1,46 @@
+{
+  "name": "bloom",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "058fa6fb4e4d42b4edda4ef33407e4212edda099e05209471a3c32d768c9eb76",
+  "selected_step": 6000,
+  "w1_initial": 0.425866,
+  "w1": 0.009458,
+  "mean_prior_change": 0.0864,
+  "reference": [
+    [
+      0.9542307257652283,
+      0.3071390986442566
+    ],
+    [
+      -0.01999523676931858,
+      -0.8580946922302246
+    ],
+    [
+      0.06124667078256607,
+      -0.6080278754234314
+    ],
+    [
+      -0.001618335023522377,
+      -0.7123072147369385
+    ],
+    [
+      -0.3634907007217407,
+      0.8903475999832153
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "calibration_mean_shift": 0.0122811,
+  "before_calibration": "a2fc5b59df18fa25847fe21415eb9fd19cd0466a02772b38c48b62d398d0fb59",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

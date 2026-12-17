@@ -1,0 +1,46 @@
+{
+  "name": "writhe",
+  "recipe": "unified_v20",
+  "trained_steps": 2400,
+  "batch_size": 64,
+  "sha256": "c7989c4d8e1f2f747f467f2e4eae4759dfc3b509f19a65d016925de35b172af3",
+  "selected_step": 2400,
+  "w1_initial": 0.465793,
+  "w1": 0.026751,
+  "mean_prior_change": 0.121555,
+  "reference": [
+    [
+      0.9419789910316467,
+      -0.14194241166114807
+    ],
+    [
+      -0.6794048547744751,
+      -0.8885974287986755
+    ],
+    [
+      0.21615919470787048,
+      -0.5267150402069092
+    ],
+    [
+      -0.22345542907714844,
+      -0.7166944146156311
+    ],
+    [
+      -0.7860392332077026,
+      0.8447687029838562
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2350,
+  "before_calibration": "b124e96cfedcb73b0109474b601077c674579d35bdda81289b038cc823b505fd",
+  "calibration_mean_shift": 0.0130888,
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "previous",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2350
+}

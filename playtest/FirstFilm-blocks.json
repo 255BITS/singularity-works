@@ -1,0 +1,275 @@
+{
+  "events": [
+    {
+      "label": "At the seam",
+      "frame": 6,
+      "tick": 183,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cut": 0,
+      "hand": 0,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Through the face",
+      "frame": 112,
+      "tick": 253,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cut": 0,
+      "hand": 3,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Lamp material",
+      "frame": 144,
+      "tick": 275,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "cut": 0,
+      "hand": 4,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Lamp placed",
+      "frame": 192,
+      "tick": 307,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "cut": 0,
+      "hand": 4,
+      "place": 1,
+      "built": 1,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Six minerals",
+      "frame": 275,
+      "tick": 362,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        16,
+        8,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "cut": 0,
+      "hand": 7,
+      "place": 1,
+      "built": 1,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Sell",
+      "frame": 321,
+      "tick": 393,
+      "trips": 0,
+      "cash": 24,
+      "bag": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "cut": 0,
+      "hand": 7,
+      "place": 0,
+      "built": 1,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "First flight",
+      "frame": 509,
+      "tick": 518,
+      "trips": 0,
+      "cash": 2,
+      "bag": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "cut": 3,
+      "hand": 7,
+      "place": 2,
+      "built": 1,
+      "marked": null,
+      "paused": false,
+      "active": 1,
+      "flying": 3
+    },
+    {
+      "label": "Unload",
+      "frame": 632,
+      "tick": 600,
+      "trips": 1,
+      "cash": 6,
+      "bag": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        4,
+        2,
+        0
+      ],
+      "cut": 4,
+      "hand": 7,
+      "place": 2,
+      "built": 1,
+      "marked": null,
+      "paused": false,
+      "active": 1,
+      "flying": 0
+    },
+    {
+      "label": "Recall",
+      "frame": 886,
+      "tick": 769,
+      "trips": 2,
+      "cash": 10,
+      "bag": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        11,
+        2,
+        0
+      ],
+      "cut": 8,
+      "hand": 7,
+      "place": 2,
+      "built": 1,
+      "marked": null,
+      "paused": true,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Dock",
+      "frame": 945,
+      "tick": 809,
+      "trips": 2,
+      "cash": 10,
+      "bag": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        11,
+        2,
+        0
+      ],
+      "cut": 8,
+      "hand": 7,
+      "place": 0,
+      "built": 1,
+      "marked": null,
+      "paused": true,
+      "active": 0,
+      "flying": 0
+    }
+  ],
+  "result": {}
+}

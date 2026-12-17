@@ -1,0 +1,362 @@
+{
+  "events": [
+    {
+      "label": "Begin",
+      "frame": 6,
+      "tick": 49,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cut": 0,
+      "hand": 0,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Seam1",
+      "frame": 104,
+      "tick": 114,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        8,
+        4,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cut": 0,
+      "hand": 3,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Seam2",
+      "frame": 168,
+      "tick": 157,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        12,
+        4,
+        0,
+        0
+      ],
+      "stock": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "cut": 0,
+      "hand": 5,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Seam3",
+      "frame": 219,
+      "tick": 191,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        12,
+        4,
+        0,
+        0
+      ],
+      "stock": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "cut": 0,
+      "hand": 7,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Seam4",
+      "frame": 275,
+      "tick": 228,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        16,
+        4,
+        0,
+        0
+      ],
+      "stock": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "cut": 0,
+      "hand": 9,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Seam5",
+      "frame": 337,
+      "tick": 269,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        20,
+        8,
+        0,
+        0
+      ],
+      "stock": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "cut": 0,
+      "hand": 11,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Seam6",
+      "frame": 388,
+      "tick": 303,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        20,
+        8,
+        0,
+        0
+      ],
+      "stock": [
+        5,
+        0,
+        3,
+        0
+      ],
+      "cut": 0,
+      "hand": 13,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Seam7",
+      "frame": 446,
+      "tick": 342,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        20,
+        12,
+        0,
+        0
+      ],
+      "stock": [
+        6,
+        0,
+        3,
+        0
+      ],
+      "cut": 0,
+      "hand": 15,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Seam8",
+      "frame": 499,
+      "tick": 377,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        24,
+        16,
+        0,
+        0
+      ],
+      "stock": [
+        6,
+        0,
+        6,
+        0
+      ],
+      "cut": 0,
+      "hand": 18,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Amethyst",
+      "frame": 730,
+      "tick": 531,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        24,
+        16,
+        8,
+        0
+      ],
+      "stock": [
+        6,
+        0,
+        6,
+        0
+      ],
+      "cut": 0,
+      "hand": 19,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Complete",
+      "frame": 1110,
+      "tick": 785,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        24,
+        16,
+        8,
+        16
+      ],
+      "stock": [
+        7,
+        0,
+        9,
+        0
+      ],
+      "cut": 0,
+      "hand": 22,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Full",
+      "frame": 1382,
+      "tick": 966,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        24,
+        0,
+        2,
+        16
+      ],
+      "stock": [
+        7,
+        0,
+        9,
+        0
+      ],
+      "cut": 8,
+      "hand": 22,
+      "place": 2,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 1,
+      "flying": 8
+    },
+    {
+      "label": "Unloaded",
+      "frame": 1458,
+      "tick": 1017,
+      "trips": 1,
+      "cash": 11,
+      "bag": [
+        24,
+        2,
+        2,
+        16
+      ],
+      "stock": [
+        9,
+        0,
+        12,
+        0
+      ],
+      "cut": 8,
+      "hand": 22,
+      "place": 2,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 1,
+      "flying": 0
+    }
+  ],
+  "result": {
+    "samples": 4,
+    "hold": 8,
+    "hand": 22,
+    "unloaded": 1,
+    "proceeds": 11
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "resonance",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "2aa442caa4e807294a6c048d8d521067eb8d9f6c0d70a1bf990aaf767989af1d",
+  "selected_step": 6000,
+  "w1_initial": 0.426227,
+  "w1": 0.011397,
+  "mean_prior_change": 0.110111,
+  "reference": [
+    [
+      0.9744585156440735,
+      0.0803232416510582
+    ],
+    [
+      0.33757320046424866,
+      -0.47361990809440613
+    ],
+    [
+      0.13015425205230713,
+      -0.2598157823085785
+    ],
+    [
+      0.3844073712825775,
+      -0.4485706388950348
+    ],
+    [
+      -0.6100408434867859,
+      0.6626961827278137
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2250,
+  "calibration_mean_shift": 0.0117364,
+  "before_calibration": "08ba9fa518dc2ff6da11850545dbf4ac37662144200d7734f8cf81644022cd67",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2250
+}

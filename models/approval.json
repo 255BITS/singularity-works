@@ -1,0 +1,46 @@
+{
+  "name": "approval",
+  "recipe": "unified_v20",
+  "trained_steps": 2400,
+  "batch_size": 64,
+  "sha256": "198c4f2044ef33870db062740ade494e2d92d69d86251cf47c3657b5e6e6203e",
+  "selected_step": 1800,
+  "w1_initial": 0.492881,
+  "w1": 0.012503,
+  "mean_prior_change": 0.160595,
+  "reference": [
+    [
+      0.8473970890045166,
+      0.9332612752914429
+    ],
+    [
+      -0.3222120404243469,
+      -0.9082974195480347
+    ],
+    [
+      -0.30595773458480835,
+      -0.35388481616973877
+    ],
+    [
+      -0.23289062082767487,
+      -0.3751676678657532
+    ],
+    [
+      -0.8734649419784546,
+      0.8547221422195435
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "before_calibration": "45342547d9c824bb60fe9ecbab05aedc409a0a5845cefe213b5cf2089cf68541",
+  "calibration_mean_shift": 0.0110712,
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "previous",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

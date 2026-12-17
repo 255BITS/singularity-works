@@ -1,0 +1,340 @@
+{
+  "title": "Singularity Works 1.5.0 · The Garden",
+  "platform": "Bazzite / Radeon 760M / Gamescope headless / Vulkan",
+  "horizon": "nightly-2026-12-13-7ec3f5b",
+  "game_sha256": "b8f9f8cf1afcd634e9413ace26f7d14ec85c4f12397477f128db40bbeaf0b0fd",
+  "mod_sha256": "95338321fc89bada7a32301966f20621a8ec06ad524e1198bd9861c4653c4949",
+  "display": {
+    "width": 3840,
+    "height": 2160,
+    "hz": 60,
+    "scale_pct": 100,
+    "dynamic_resolution": false,
+    "frame_generation": false,
+    "stream_measured": false
+  },
+  "samples_5s": {
+    "MotionFleet": {
+      "frames": 301,
+      "avg_fps": 60.0015,
+      "low_1pct_fps": 59.2543,
+      "p50_ms": 16.6662,
+      "p95_ms": 16.7383,
+      "p99_ms": 16.8444,
+      "max_ms": 16.9049,
+      "cpu_ms": 1.943,
+      "gpu_ms": 5.9906
+    },
+    "MotionBeam": {
+      "frames": 300,
+      "avg_fps": 60.1601,
+      "low_1pct_fps": 59.157,
+      "p50_ms": 16.6658,
+      "p95_ms": 16.7052,
+      "p99_ms": 16.7674,
+      "max_ms": 17.1083,
+      "cpu_ms": 3.0848,
+      "gpu_ms": 5.718
+    },
+    "MotionNest": {
+      "frames": 301,
+      "avg_fps": 60.1003,
+      "low_1pct_fps": 59.4784,
+      "p50_ms": 16.6689,
+      "p95_ms": 16.7534,
+      "p99_ms": 16.7894,
+      "max_ms": 16.8581,
+      "cpu_ms": 2.5439,
+      "gpu_ms": 4.6835
+    },
+    "ReefHive": {
+      "frames": 301,
+      "avg_fps": 60.0953,
+      "low_1pct_fps": 59.5789,
+      "p50_ms": 16.68,
+      "p95_ms": 16.7591,
+      "p99_ms": 16.7763,
+      "max_ms": 16.8041,
+      "cpu_ms": 3.9632,
+      "gpu_ms": 9.1434
+    },
+    "ReefFire": {
+      "frames": 301,
+      "avg_fps": 60.1031,
+      "low_1pct_fps": 59.4646,
+      "p50_ms": 16.6681,
+      "p95_ms": 16.7512,
+      "p99_ms": 16.785,
+      "max_ms": 16.8515,
+      "cpu_ms": 3.9392,
+      "gpu_ms": 9.4905
+    },
+    "ReefCore": {
+      "frames": 301,
+      "avg_fps": 60.1232,
+      "low_1pct_fps": 59.5858,
+      "p50_ms": 16.6942,
+      "p95_ms": 16.7339,
+      "p99_ms": 16.7595,
+      "max_ms": 16.8357,
+      "cpu_ms": 3.8055,
+      "gpu_ms": 9.1149
+    },
+    "ReefOrbit": {
+      "frames": 301,
+      "avg_fps": 60.1564,
+      "low_1pct_fps": 59.6062,
+      "p50_ms": 16.6766,
+      "p95_ms": 16.7389,
+      "p99_ms": 16.7516,
+      "max_ms": 16.8422,
+      "cpu_ms": 2.9424,
+      "gpu_ms": 8.149
+    },
+    "ReefTool": {
+      "frames": 301,
+      "avg_fps": 60.1555,
+      "low_1pct_fps": 59.5892,
+      "p50_ms": 16.6659,
+      "p95_ms": 16.7126,
+      "p99_ms": 16.7667,
+      "max_ms": 16.7983,
+      "cpu_ms": 3.1757,
+      "gpu_ms": 8.2382
+    },
+    "TyphoonHive": {
+      "frames": 238,
+      "avg_fps": 47.5922,
+      "low_1pct_fps": 26.5851,
+      "p50_ms": 16.8401,
+      "p95_ms": 33.4129,
+      "p99_ms": 34.2355,
+      "max_ms": 44.3438,
+      "cpu_ms": 10.5578,
+      "gpu_ms": 7.5173
+    },
+    "TyphoonFire": {
+      "frames": 229,
+      "avg_fps": 45.6846,
+      "low_1pct_fps": 28.3891,
+      "p50_ms": 16.8396,
+      "p95_ms": 33.666,
+      "p99_ms": 34.6982,
+      "max_ms": 36.0686,
+      "cpu_ms": 11.5321,
+      "gpu_ms": 7.9475
+    },
+    "TyphoonCore": {
+      "frames": 221,
+      "avg_fps": 44.1982,
+      "low_1pct_fps": 28.3656,
+      "p50_ms": 17.1766,
+      "p95_ms": 33.8517,
+      "p99_ms": 35.0542,
+      "max_ms": 35.6525,
+      "cpu_ms": 10.1104,
+      "gpu_ms": 7.29
+    },
+    "GardenTVOpening": {
+      "frames": 297,
+      "avg_fps": 59.4962,
+      "low_1pct_fps": 31.1659,
+      "p50_ms": 16.6926,
+      "p95_ms": 16.9373,
+      "p99_ms": 31.0558,
+      "max_ms": 32.7627,
+      "cpu_ms": 4.9552,
+      "gpu_ms": 5.0945
+    },
+    "GardenTVLanding": {
+      "frames": 301,
+      "avg_fps": 60.1054,
+      "low_1pct_fps": 59.2588,
+      "p50_ms": 16.6694,
+      "p95_ms": 16.7897,
+      "p99_ms": 16.8423,
+      "max_ms": 16.9153,
+      "cpu_ms": 4.2784,
+      "gpu_ms": 5.3261
+    },
+    "CrownFleet": {
+      "frames": 235,
+      "avg_fps": 46.6897,
+      "low_1pct_fps": 28.573,
+      "p50_ms": 16.8965,
+      "p95_ms": 33.939,
+      "p99_ms": 34.7598,
+      "max_ms": 35.4627,
+      "cpu_ms": 9.4379,
+      "gpu_ms": 7.4023
+    },
+    "CrownBeam": {
+      "frames": 218,
+      "avg_fps": 43.5917,
+      "low_1pct_fps": 24.9235,
+      "p50_ms": 17.0748,
+      "p95_ms": 34.4843,
+      "p99_ms": 35.8778,
+      "max_ms": 48.5396,
+      "cpu_ms": 10.0556,
+      "gpu_ms": 7.8027
+    },
+    "CrownCore": {
+      "frames": 300,
+      "avg_fps": 59.9945,
+      "low_1pct_fps": 58.993,
+      "p50_ms": 16.6729,
+      "p95_ms": 16.8586,
+      "p99_ms": 16.9267,
+      "max_ms": 16.9673,
+      "cpu_ms": 10.3647,
+      "gpu_ms": 7.4841
+    }
+  },
+  "tests": {
+    "rust_pass": 92,
+    "rust_fail": 0,
+    "ignored_utilities": 2,
+    "model_pairs": 49152,
+    "model_max_error": 5.960464477539062e-07,
+    "island_targets_visible": 249,
+    "island_targets_total": 256,
+    "island_frame_samples": 15303,
+    "island_handoffs": 849,
+    "island_max_speed": 12.222,
+    "planet_patrol_max_speed": 8.508,
+    "final_formation_max_speed": 8.378,
+    "units": "blocks per second",
+    "rejected_edits": 49,
+    "recovered_all": true,
+    "planet_map_fnv1a": "307c243210d9da68"
+  },
+  "island": {
+    "drones": 8868,
+    "drill": 1259,
+    "wild": 6867,
+    "total": 16994,
+    "protected_floor": 1120
+  },
+  "fixed_camera": {
+    "scans": [
+      {
+        "client_blocks": 65536,
+        "materials": 22,
+        "client_lag_blocks": 0,
+        "accepted_cuts": 0
+      },
+      {
+        "client_blocks": 60999,
+        "materials": 22,
+        "client_lag_blocks": 8,
+        "accepted_cuts": 4545
+      },
+      {
+        "client_blocks": 48445,
+        "materials": 21,
+        "client_lag_blocks": 16,
+        "accepted_cuts": 17107
+      },
+      {
+        "client_blocks": 31338,
+        "materials": 21,
+        "client_lag_blocks": 32,
+        "accepted_cuts": 34230
+      },
+      {
+        "client_blocks": 0,
+        "materials": 0,
+        "client_lag_blocks": 0,
+        "accepted_cuts": 65536
+      }
+    ],
+    "drilled": 4778,
+    "drones": 60758,
+    "eaten": 65536,
+    "cargo": 0
+  },
+  "controller": {
+    "frames": 16182,
+    "ticks": 16182,
+    "scans": [
+      {
+        "client_blocks": 65536,
+        "materials": 22,
+        "client_lag_blocks": 0,
+        "accepted_cuts": 0
+      },
+      {
+        "client_blocks": 64844,
+        "materials": 22,
+        "client_lag_blocks": 4,
+        "accepted_cuts": 696
+      },
+      {
+        "client_blocks": 64227,
+        "materials": 22,
+        "client_lag_blocks": 4,
+        "accepted_cuts": 1313
+      },
+      {
+        "client_blocks": 60767,
+        "materials": 22,
+        "client_lag_blocks": 8,
+        "accepted_cuts": 4777
+      },
+      {
+        "client_blocks": 47956,
+        "materials": 21,
+        "client_lag_blocks": 30,
+        "accepted_cuts": 17610
+      },
+      {
+        "client_blocks": 29489,
+        "materials": 21,
+        "client_lag_blocks": 32,
+        "accepted_cuts": 36079
+      },
+      {
+        "client_blocks": 0,
+        "materials": 0,
+        "client_lag_blocks": 0,
+        "accepted_cuts": 65536
+      },
+      {
+        "client_blocks": 0,
+        "materials": 0,
+        "client_lag_blocks": 0,
+        "accepted_cuts": 65536
+      }
+    ],
+    "drilled": 16791,
+    "drones": 48745,
+    "eaten": 65536,
+    "cargo": 0,
+    "choices": [
+      20,
+      20,
+      30,
+      20
+    ],
+    "skies": 9,
+    "endings": [
+      "Plant it",
+      "Feed it"
+    ]
+  },
+  "movies": {
+    "Swarm": {
+      "bytes": 93302916,
+      "frames": 2822,
+      "seconds": 94.067,
+      "sha256": "90f4115b9d69717e187cba2da3fc8aa0b23852b5d52130e4f011a0583a9e3aa4"
+    },
+    "Devour": {
+      "bytes": 95888025,
+      "frames": 7329,
+      "seconds": 244.3,
+      "sha256": "57888eea3c761b8015c06db2da5530c6190535347d6ffe284f8eca7bce419a57"
+    }
+  }
+}

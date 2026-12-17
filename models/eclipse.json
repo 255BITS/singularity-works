@@ -1,0 +1,46 @@
+{
+  "name": "eclipse",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "5ae6ce663bf4cce49b27c51c96c6e46225dbf496ade53c4bb263ca1cfaeb5a5d",
+  "selected_step": 2700,
+  "w1_initial": 0.338318,
+  "w1": 0.009666,
+  "mean_prior_change": 0.048315,
+  "reference": [
+    [
+      0.8434743285179138,
+      0.15677118301391602
+    ],
+    [
+      0.27821698784828186,
+      -0.2475242018699646
+    ],
+    [
+      0.2636401057243347,
+      -0.10616002231836319
+    ],
+    [
+      0.25075197219848633,
+      -0.17086735367774963
+    ],
+    [
+      -0.8060697317123413,
+      0.292763888835907
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "calibration_mean_shift": 0.0068327,
+  "before_calibration": "f4d7cd50e4d3528472c30c1c8cc7bf256b4ede0b301f124cbe416debd76c4835",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

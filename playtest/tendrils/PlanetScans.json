@@ -1,0 +1,90 @@
+[
+  {
+    "frame": 3467,
+    "tips": 128,
+    "removed": 0,
+    "drilled": 0,
+    "swallowed": 0,
+    "in_flight": 0,
+    "blocks_visible_to_client": 65536,
+    "materials": 22,
+    "replication_lag": 0
+  },
+  {
+    "frame": 3636,
+    "tips": 128,
+    "removed": 1512,
+    "drilled": 973,
+    "swallowed": 767,
+    "in_flight": 745,
+    "blocks_visible_to_client": 64028,
+    "materials": 22,
+    "replication_lag": 4
+  },
+  {
+    "frame": 3775,
+    "tips": 128,
+    "removed": 2525,
+    "drilled": 1446,
+    "swallowed": 2176,
+    "in_flight": 349,
+    "blocks_visible_to_client": 63015,
+    "materials": 22,
+    "replication_lag": 4
+  },
+  {
+    "frame": 4003,
+    "tips": 256,
+    "removed": 5428,
+    "drilled": 3454,
+    "swallowed": 4650,
+    "in_flight": 778,
+    "blocks_visible_to_client": 60116,
+    "materials": 22,
+    "replication_lag": 8
+  },
+  {
+    "frame": 4691,
+    "tips": 512,
+    "removed": 19509,
+    "drilled": 12154,
+    "swallowed": 18289,
+    "in_flight": 1220,
+    "blocks_visible_to_client": 46079,
+    "materials": 22,
+    "replication_lag": 52
+  },
+  {
+    "frame": 5186,
+    "tips": 1024,
+    "removed": 38113,
+    "drilled": 23056,
+    "swallowed": 35955,
+    "in_flight": 2158,
+    "blocks_visible_to_client": 27455,
+    "materials": 22,
+    "replication_lag": 32
+  },
+  {
+    "frame": 5794,
+    "tips": 1024,
+    "removed": 65536,
+    "drilled": 34321,
+    "swallowed": 65536,
+    "in_flight": 0,
+    "blocks_visible_to_client": 0,
+    "materials": 0,
+    "replication_lag": 0
+  },
+  {
+    "frame": 5930,
+    "tips": 1024,
+    "removed": 65536,
+    "drilled": 34321,
+    "swallowed": 65536,
+    "in_flight": 0,
+    "blocks_visible_to_client": 0,
+    "materials": 0,
+    "replication_lag": 0
+  }
+]

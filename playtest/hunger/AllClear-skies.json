@@ -1,0 +1,56 @@
+[
+  {
+    "sky": 0,
+    "frame": 3236,
+    "blocks": 1024,
+    "removed": 0
+  },
+  {
+    "sky": 1,
+    "frame": 4058,
+    "blocks": 1024,
+    "removed": 0
+  },
+  {
+    "sky": 2,
+    "frame": 4970,
+    "blocks": 1024,
+    "removed": 0
+  },
+  {
+    "sky": 3,
+    "frame": 5996,
+    "blocks": 1024,
+    "removed": 0
+  },
+  {
+    "sky": 4,
+    "frame": 7015,
+    "blocks": 1024,
+    "removed": 0
+  },
+  {
+    "sky": 5,
+    "frame": 7992,
+    "blocks": 1024,
+    "removed": 0
+  },
+  {
+    "sky": 6,
+    "frame": 8816,
+    "blocks": 1024,
+    "removed": 0
+  },
+  {
+    "sky": 7,
+    "frame": 9818,
+    "blocks": 1024,
+    "removed": 0
+  },
+  {
+    "sky": 8,
+    "frame": 10817,
+    "blocks": 1024,
+    "removed": 0
+  }
+]

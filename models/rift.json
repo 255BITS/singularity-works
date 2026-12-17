@@ -1,0 +1,46 @@
+{
+  "name": "rift",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "e3feb2a16f446df9417a7436b3e4aa5a88d0f002d6a51d19f06303e5735edf5c",
+  "selected_step": 4700,
+  "w1_initial": 0.412997,
+  "w1": 0.009851,
+  "mean_prior_change": 0.148305,
+  "reference": [
+    [
+      0.9421765208244324,
+      0.4839450418949127
+    ],
+    [
+      -0.43281590938568115,
+      -0.7551921010017395
+    ],
+    [
+      -0.17426380515098572,
+      -0.42517396807670593
+    ],
+    [
+      -0.09068021178245544,
+      -0.5258684158325195
+    ],
+    [
+      -1.0017750263214111,
+      1.109168291091919
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2300,
+  "calibration_mean_shift": 0.0081175,
+  "before_calibration": "07adbf4053bc45d95625165a8b3ffa9ccd85e1a250cd801b714d0de987b85338",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2300
+}

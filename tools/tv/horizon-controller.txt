@@ -1,0 +1,9 @@
+enabled:true
+lookSensitivity:0.5
+moveDeadzone:0.15
+lookDeadzone:0.12
+triggerThreshold:0.4
+glyphs:auto
+gameplayGuide:off
+playInBackground:false
+bindLayout:2

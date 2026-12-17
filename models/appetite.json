@@ -1,0 +1,46 @@
+{
+  "name": "appetite",
+  "recipe": "unified_v20",
+  "trained_steps": 600,
+  "batch_size": 256,
+  "sha256": "622a009539a268058fc2cfb931b6b68209205cdd4e1c361b1887489a02232365",
+  "selected_step": 400,
+  "w1_initial": 0.50657,
+  "w1": 0.018793,
+  "mean_prior_change": 0.191087,
+  "reference": [
+    [
+      0.9717698693275452,
+      0.8590306043624878
+    ],
+    [
+      -0.20985154807567596,
+      -0.9425772428512573
+    ],
+    [
+      -0.25537824630737305,
+      -0.31012189388275146
+    ],
+    [
+      -0.27365463972091675,
+      -0.3933398127555847
+    ],
+    [
+      -0.803635835647583,
+      0.9566720724105835
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2250,
+  "before_calibration": "353ef65e96dae42e9bf4fb9d1a6d0be6b7dce8e10497342e7a5838fce44ce47c",
+  "calibration_mean_shift": 0.0075774,
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "previous",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2250
+}

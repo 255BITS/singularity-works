@@ -1,0 +1,401 @@
+{
+  "horizon": "nightly-2026-12-13-7ec3f5b",
+  "gpu": "AMD Radeon 760M",
+  "platform": "Bazzite",
+  "input": "Horizon virtual Xbox controller",
+  "game": "Singularity Works 1.2.0",
+  "instance_zip_sha256": "dcf2dfb720afc49e3708cd172e2b9e50607fa2ad1ecf70841fd2c771334d29e8",
+  "hmod_sha256": "4c279d31359fa9c75f72c67c3b69f9cde482e53b72cb1606f993b62cf36e2ac8",
+  "native_rendering": {
+    "size": [
+      3840,
+      2160
+    ],
+    "frame_cap_hz": 60,
+    "frame_generation": false,
+    "vertical_fov_degrees": 59,
+    "gui_scale": 7,
+    "release_first_drone": {
+      "seconds": 15.016727903366087,
+      "frames": 901,
+      "avg_fps": 59.99975532606111,
+      "low_1pct_fps": 59.34206715074739,
+      "p50_ms": 16.66909408569336,
+      "p95_ms": 16.76259994506836,
+      "p99_ms": 16.794187545776367,
+      "max_ms": 17.006620407104492
+    },
+    "release_open_pit": {
+      "seconds": 25.00002157211304,
+      "frames": 1500,
+      "avg_fps": 59.99994822697339,
+      "low_1pct_fps": 59.624572897805486,
+      "p50_ms": 16.674564361572266,
+      "p95_ms": 16.720369338989258,
+      "p99_ms": 16.757699966430664,
+      "max_ms": 16.84014129638672
+    },
+    "preliminary_quarry_idle": {
+      "seconds": 15.033538234710694,
+      "frames": 451,
+      "avg_fps": 29.999591111471908,
+      "low_1pct_fps": 29.85308982736696,
+      "p50_ms": 33.33250045776367,
+      "p95_ms": 33.387271881103516,
+      "p99_ms": 33.4366455078125,
+      "max_ms": 33.57526397705078
+    },
+    "preliminary_quarry_movement": {
+      "seconds": 9.01657349395752,
+      "frames": 541,
+      "avg_fps": 60.000620009646966,
+      "low_1pct_fps": 59.51731071409334,
+      "p50_ms": 16.66948127746582,
+      "p95_ms": 16.751684188842773,
+      "p99_ms": 16.7810001373291,
+      "max_ms": 16.84099006652832
+    },
+    "preliminary_10_drones_with_screenshots": {
+      "seconds": 19.015983036756516,
+      "frames": 1122,
+      "avg_fps": 59.00299752220305,
+      "low_1pct_fps": 22.560840115549173,
+      "p50_ms": 16.678449630737305,
+      "p95_ms": 16.74582290649414,
+      "p99_ms": 16.774368286132812,
+      "max_ms": 346.94268798828125
+    },
+    "preliminary_10_drones": {
+      "seconds": 12.0041422996521,
+      "frames": 721,
+      "avg_fps": 60.0626002259983,
+      "low_1pct_fps": 59.54720120257888,
+      "p50_ms": 16.672618865966797,
+      "p95_ms": 16.7497501373291,
+      "p99_ms": 16.77547836303711,
+      "max_ms": 16.818561553955078
+    },
+    "installed_open_pit": {
+      "seconds": 24.99999298286438,
+      "frames": 1500,
+      "avg_fps": 60.00001684113022,
+      "low_1pct_fps": 59.57217270091279,
+      "p50_ms": 16.68080711364746,
+      "p95_ms": 16.725046157836914,
+      "p99_ms": 16.760883331298828,
+      "max_ms": 16.829700469970703
+    }
+  },
+  "earlier_benchmark": {
+    "start": {
+      "tier": 10,
+      "stars": 40,
+      "work": 5684,
+      "drones": 10,
+      "cut": 130,
+      "hand": 0,
+      "gems": 0,
+      "away": 2,
+      "field": [
+        0,
+        0
+      ],
+      "stolen": 194
+    },
+    "end": {
+      "tier": 10,
+      "stars": 40,
+      "work": 5714,
+      "drones": 10,
+      "cut": 264,
+      "hand": 0,
+      "gems": 0,
+      "away": 2,
+      "field": [
+        0,
+        0
+      ],
+      "stolen": 200
+    }
+  },
+  "release_benchmark": {
+    "start": {
+      "tier": 10,
+      "stars": 40,
+      "work": 5674,
+      "drones": 10,
+      "cut": 94,
+      "hand": 0,
+      "gems": 0,
+      "away": 2,
+      "field": [
+        0,
+        0
+      ],
+      "stolen": 192
+    },
+    "end": {
+      "tier": 10,
+      "stars": 40,
+      "work": 5704,
+      "drones": 10,
+      "cut": 224,
+      "hand": 0,
+      "gems": 0,
+      "away": 2,
+      "field": [
+        0,
+        0
+      ],
+      "stolen": 198
+    }
+  },
+  "release_resume": {
+    "quit_while_returning": {
+      "stage": 3,
+      "loads": 4,
+      "cut": 16,
+      "hand": 6,
+      "trips": 3,
+      "credits": 14,
+      "minerals": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        18,
+        0,
+        0
+      ],
+      "paused": true,
+      "hole_mask_hash": "b4f3ade5f5a31678960660a8bebd8b6dd03178c3ec511f615f7d285733e70cc8"
+    },
+    "delivered": {
+      "stage": 0,
+      "loads": 0,
+      "cut": 16,
+      "hand": 6,
+      "trips": 4,
+      "credits": 17,
+      "minerals": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        1,
+        23,
+        0,
+        0
+      ],
+      "paused": true,
+      "hole_mask_hash": "b4f3ade5f5a31678960660a8bebd8b6dd03178c3ec511f615f7d285733e70cc8"
+    },
+    "reopened": {
+      "stage": 0,
+      "loads": 0,
+      "cut": 16,
+      "hand": 6,
+      "trips": 4,
+      "credits": 17,
+      "minerals": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        1,
+        23,
+        0,
+        0
+      ],
+      "paused": true,
+      "hole_mask_hash": "b4f3ade5f5a31678960660a8bebd8b6dd03178c3ec511f615f7d285733e70cc8"
+    }
+  },
+  "controller_campaign": {
+    "tier": 10,
+    "stars": 40,
+    "taps": 809,
+    "feeds": 40,
+    "bonds": 35,
+    "shipments": 17,
+    "scans": 15,
+    "work": 661,
+    "choices": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ticks_per_second": 20,
+    "workshop_ticks": {
+      "1": 841,
+      "2": 1677,
+      "3": 2588,
+      "4": 3564,
+      "5": 4437,
+      "6": 5488,
+      "7": 6605,
+      "8": 7724,
+      "9": 8756,
+      "10": 9899
+    },
+    "star_ticks": {
+      "2": 10243,
+      "8": 10939,
+      "16": 12165,
+      "32": 14071,
+      "40": 15263
+    },
+    "drill": 30,
+    "price": 20,
+    "power": 90,
+    "circuits": 20
+  },
+  "prior_build_checks": {
+    "hmod_sha256": "fa3db7cab06a923fd15ec206f706007eea8dcb6cb7ee6e6726a8e152984c61ce",
+    "change_since_measurement": "Waxed copper supports and a README link. Gameplay logic and all twenty trained models are unchanged.",
+    "includes": [
+      "release_first_drone",
+      "release_open_pit",
+      "release_resume",
+      "controller_campaign"
+    ]
+  },
+  "imported_campaign": {
+    "tier": 10,
+    "stars": 40,
+    "taps": 876,
+    "feeds": 40,
+    "bonds": 32,
+    "shipments": 17,
+    "scans": 15,
+    "work": 695,
+    "choices": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "ticks_per_second": 20,
+    "workshop_ticks": {
+      "1": 844,
+      "2": 1698,
+      "3": 2641,
+      "4": 3621,
+      "5": 4566,
+      "6": 5601,
+      "7": 6738,
+      "8": 7841,
+      "9": 8847,
+      "10": 10027
+    },
+    "star_ticks": {
+      "2": 10419,
+      "8": 11163,
+      "16": 12401,
+      "32": 14595,
+      "40": 15953
+    },
+    "drill": 30,
+    "price": 20,
+    "power": 90,
+    "circuits": 20
+  },
+  "native_tests": {
+    "passed": 50,
+    "failed": 0,
+    "optional_art_and_mixer": 2,
+    "max_camera_quads": 3948,
+    "quad_limit": 4096,
+    "full_checkpoint_test_bytes": 33075,
+    "exhaustion": {
+      "cut": 17022,
+      "ticks": 79200,
+      "trips": 4519
+    }
+  },
+  "exports": {
+    "FirstFilm": "FirstFilm-blocks.json",
+    "StripFilm": "StripFilm-blocks.json",
+    "CavePad": "CavePad-blocks.json",
+    "FinalMark": "FinalMark-blocks.json",
+    "FinalPrism": "FinalPrism-blocks.json"
+  },
+  "whole_island": {
+    "before": 18173,
+    "target": 17022,
+    "after": 1151,
+    "roofed": 72,
+    "deliveries": 4523,
+    "stolen": 904,
+    "depleted_at": 3964,
+    "stable_for": 30,
+    "total": 3994,
+    "by_kind": {
+      "amethyst_block": 536,
+      "calcite": 464,
+      "coal_ore": 387,
+      "copper_ore": 478,
+      "deepslate": 6242,
+      "deepslate_diamond_ore": 435,
+      "granite": 1437,
+      "moss_block": 949,
+      "nether_quartz_ore": 170,
+      "raw_gold_block": 8,
+      "rooted_dirt": 1097,
+      "shroomlight": 74,
+      "stone": 4411,
+      "warped_stem": 44,
+      "warped_wart_block": 290
+    },
+    "readings": 146,
+    "full_counts": "HollowCut-counts.json",
+    "solids_checked": 21,
+    "last_tick_pending": 4
+  },
+  "reopened_depleted": {
+    "blocks": 1151,
+    "cut": 17022,
+    "trips": 10177,
+    "gems": 8,
+    "remaining": 72,
+    "strikes_prior": 1766,
+    "ore_prior": 915633340416,
+    "strikes_after": 1769,
+    "ore_after": 949993078784
+  },
+  "clean_build": [
+    {
+      "mod": "4c279d31359fa9c75f72c67c3b69f9cde482e53b72cb1606f993b62cf36e2ac8",
+      "wasm": "13a5f05b2216e4091e83fe50439f5f4021bcb8ab829e7aabd9e6b084ce025d74",
+      "size": 15452621,
+      "models": 20
+    },
+    {
+      "mod": "5c6c30cd83862573a6fc07d61833599f23b5427bd9faf781d05ab6a6189bcbdb",
+      "wasm": "047a05b0bd3a630ccbde3c0c79ae66d3b83443653f0e7f3379193cbfd858c3eb",
+      "size": 15452653,
+      "models": 20
+    }
+  ],
+  "particle_gan": {
+    "reference_count": 49152,
+    "training_steps": 2400,
+    "calibration_steps": 1200,
+    "mean": {
+      "test_before": 0.0392401,
+      "test_gan": 0.0220293,
+      "test_after": 0.0062087
+    },
+    "generators": 20
+  }
+}

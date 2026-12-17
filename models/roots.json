@@ -1,0 +1,46 @@
+{
+  "name": "roots",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "615993f62236efc988459a41471c089de641ef918cffdc5fe644d42d1663e5a5",
+  "selected_step": 6000,
+  "w1_initial": 0.308114,
+  "w1": 0.019889,
+  "mean_prior_change": 0.139824,
+  "reference": [
+    [
+      0.5923269987106323,
+      0.16752706468105316
+    ],
+    [
+      -0.19925101101398468,
+      -0.7242775559425354
+    ],
+    [
+      -0.09816920757293701,
+      -0.231499582529068
+    ],
+    [
+      -0.12421190738677979,
+      -0.43671929836273193
+    ],
+    [
+      -0.6623458862304688,
+      0.6464917063713074
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2350,
+  "calibration_mean_shift": 0.0076882,
+  "before_calibration": "09c785e4aeab3e6e09e14f36fed06efad99d0d14ed0d7eec33adcbd9c0ca079f",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2350
+}

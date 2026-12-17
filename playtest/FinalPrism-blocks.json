@@ -1,0 +1,113 @@
+{
+  "events": [
+    {
+      "label": "Entrance",
+      "frame": 6,
+      "tick": 132,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "cut": 0,
+      "hand": 0,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Prism",
+      "frame": 318,
+      "tick": 340,
+      "trips": 0,
+      "cash": 0,
+      "bag": [
+        4,
+        0,
+        0,
+        16
+      ],
+      "stock": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "cut": 0,
+      "hand": 3,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "Cave sale",
+      "frame": 382,
+      "tick": 382,
+      "trips": 0,
+      "cash": 20,
+      "bag": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "cut": 0,
+      "hand": 3,
+      "place": 1,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    },
+    {
+      "label": "First drill",
+      "frame": 538,
+      "tick": 486,
+      "trips": 0,
+      "cash": 12,
+      "bag": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "stock": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "cut": 0,
+      "hand": 3,
+      "place": 0,
+      "built": 0,
+      "marked": null,
+      "paused": false,
+      "active": 0,
+      "flying": 0
+    }
+  ],
+  "result": {}
+}

@@ -1,0 +1,46 @@
+{
+  "name": "aurora",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "98a8ca281b385d6559424e3602a43cdba082d90f56c15c3cb3af59dbcbd23483",
+  "selected_step": 3600,
+  "w1_initial": 0.374145,
+  "w1": 0.009207,
+  "mean_prior_change": 0.127406,
+  "reference": [
+    [
+      0.8075076937675476,
+      0.1763482391834259
+    ],
+    [
+      -0.3358153700828552,
+      -0.7533421516418457
+    ],
+    [
+      0.09508787840604782,
+      -0.15473222732543945
+    ],
+    [
+      -0.031013399362564087,
+      -0.40629616379737854
+    ],
+    [
+      -0.9634330868721008,
+      0.7372790575027466
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2350,
+  "calibration_mean_shift": 0.0076886,
+  "before_calibration": "2d172a762bf8f5055c1dca78d11b0deafc9be9fd038c7892e7b95116b96c81be",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2350
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "label": "Resumed",
+    "frame": 18,
+    "tick": 10882,
+    "position": [
+      0.5,
+      225.0,
+      44.5
+    ],
+    "mass": 1035,
+    "level": 10,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 807,
+    "drones": 10,
+    "carried": 3,
+    "trips": 209,
+    "flight": 35,
+    "sky": 8,
+    "wish": 4,
+    "credits": 0,
+    "swallowed": 959,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 779,
+    "torn": 164,
+    "pleased": 75
+  },
+  {
+    "label": "Sky 8",
+    "frame": 66,
+    "tick": 10937,
+    "position": [
+      0.5,
+      225.0,
+      44.5
+    ],
+    "mass": 1035,
+    "level": 10,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 807,
+    "drones": 10,
+    "carried": 3,
+    "trips": 209,
+    "flight": 35,
+    "sky": 8,
+    "wish": 4,
+    "credits": 0,
+    "swallowed": 959,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 779,
+    "torn": 164,
+    "pleased": 75
+  },
+  {
+    "label": "Plant it",
+    "frame": 986,
+    "tick": 11868,
+    "position": [
+      0.5,
+      225.0,
+      44.5
+    ],
+    "mass": 1035,
+    "level": 10,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 807,
+    "drones": 10,
+    "carried": 3,
+    "trips": 209,
+    "flight": 35,
+    "sky": 8,
+    "wish": 4,
+    "credits": 0,
+    "swallowed": 959,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 779,
+    "torn": 164,
+    "pleased": 75
+  },
+  {
+    "label": "Feed it",
+    "frame": 1156,
+    "tick": 12044,
+    "position": [
+      0.5,
+      225.0,
+      44.5
+    ],
+    "mass": 1035,
+    "level": 10,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 807,
+    "drones": 10,
+    "carried": 3,
+    "trips": 209,
+    "flight": 35,
+    "sky": 8,
+    "wish": 4,
+    "credits": 0,
+    "swallowed": 959,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 779,
+    "torn": 164,
+    "pleased": 75
+  },
+  {
+    "label": "Back at the nest",
+    "frame": 1192,
+    "tick": 12084,
+    "position": [
+      -3.5,
+      97.0,
+      -10.5
+    ],
+    "mass": 1078,
+    "level": 10,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 849,
+    "drones": 10,
+    "carried": 10,
+    "trips": 218,
+    "flight": 46,
+    "sky": 8,
+    "wish": 1,
+    "credits": 0,
+    "swallowed": 1001,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 808,
+    "torn": 177,
+    "pleased": 76
+  },
+  {
+    "label": "Fleet resumed",
+    "frame": 1232,
+    "tick": 12130,
+    "position": [
+      -3.5,
+      97.0,
+      -10.5
+    ],
+    "mass": 1153,
+    "level": 10,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 890,
+    "drones": 10,
+    "carried": 3,
+    "trips": 230,
+    "flight": 46,
+    "sky": 8,
+    "wish": 5,
+    "credits": 0,
+    "swallowed": 1072,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 856,
+    "torn": 200,
+    "pleased": 80
+  },
+  {
+    "label": "After home benchmark",
+    "frame": 1232,
+    "tick": 12232,
+    "position": [
+      -3.5,
+      97.0,
+      -10.5
+    ],
+    "mass": 1303,
+    "level": 10,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 964,
+    "drones": 10,
+    "carried": 16,
+    "trips": 248,
+    "flight": 14,
+    "sky": 8,
+    "wish": 2,
+    "credits": 0,
+    "swallowed": 1216,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 948,
+    "torn": 252,
+    "pleased": 86
+  }
+]

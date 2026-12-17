@@ -1,0 +1,46 @@
+{
+  "name": "reach",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "3e9d2915fb6f2f49fcfea641d8759503a8e6001ce8fb0479cebac0c53262333e",
+  "selected_step": 6000,
+  "w1_initial": 0.461832,
+  "w1": 0.006956,
+  "mean_prior_change": 0.120923,
+  "reference": [
+    [
+      0.9531020522117615,
+      -0.27694812417030334
+    ],
+    [
+      0.25213688611984253,
+      -0.7841174602508545
+    ],
+    [
+      0.30671605467796326,
+      -0.6150319576263428
+    ],
+    [
+      0.29832565784454346,
+      -0.7749205231666565
+    ],
+    [
+      -0.9912155270576477,
+      0.8529461622238159
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "calibration_mean_shift": 0.0155817,
+  "before_calibration": "dbb2081e638e515ca5c518b953d9ea5a5c811c7faea7767b6aad1816f7bd72e2",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

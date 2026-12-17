@@ -1,0 +1,121 @@
+{
+  "game": "Singularity Works 1.0.0",
+  "horizon": "nightly-2026-12-13-7ec3f5b",
+  "instance_zip_sha256": "b01ff5dbe7851c13c0819f89df8cc57afe9214c89d1d269f5f1c1f84a4a541d9",
+  "gpu": "AMD Radeon 760M",
+  "platform": "Bazzite",
+  "input": "Horizon virtual Xbox controller",
+  "native_rendering": {
+    "size": [
+      3840,
+      2160
+    ],
+    "frame_cap_hz": 60,
+    "frame_generation": false,
+    "revised_garden_development": {
+      "seconds": 795.0247464466095,
+      "frames": 47631,
+      "avg_fps": 59.91134265051295,
+      "low_1pct_fps": 51.063333396908625,
+      "p50_ms": 16.66997528076172,
+      "p95_ms": 16.734676361083984,
+      "p99_ms": 16.762407302856445,
+      "max_ms": 183.11163330078125
+    },
+    "final_40_stars": {
+      "seconds": 20.016605144500733,
+      "frames": 1201,
+      "avg_fps": 60.00018441338725,
+      "low_1pct_fps": 59.66582434255548,
+      "p50_ms": 16.665571212768555,
+      "p95_ms": 16.728107452392578,
+      "p99_ms": 16.749114990234375,
+      "max_ms": 16.777759552001953
+    },
+    "first_postgame_development": {
+      "seconds": 15.016616413116456,
+      "frames": 901,
+      "avg_fps": 60.000200791771576,
+      "low_1pct_fps": 59.78956510791334,
+      "p50_ms": 16.66676139831543,
+      "p95_ms": 16.69552230834961,
+      "p99_ms": 16.7128849029541,
+      "max_ms": 16.74121856689453
+    },
+    "first_campaign_development": {
+      "frames": 47498,
+      "avg_fps": 59.72,
+      "p95_ms": 16.74,
+      "p99_ms": 16.8
+    }
+  },
+  "fixed_step_functional_test": {
+    "steps_per_second": 20,
+    "start": {
+      "tier": 0,
+      "drill": 0,
+      "price": 0,
+      "drones": 0,
+      "credits": 0,
+      "taps": 0,
+      "cargo": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "meals": 0,
+      "jobs": 0,
+      "signals": 0,
+      "lessons": 0,
+      "feeds": 0,
+      "work": 0
+    },
+    "campaign_frame": 15455,
+    "campaign": {
+      "tier": 10,
+      "drill": 30,
+      "price": 20,
+      "drones": 10,
+      "credits": 60379125379045414,
+      "taps": 988,
+      "cargo": [
+        1073741824,
+        3221225472,
+        2147483648,
+        0
+      ],
+      "meals": 0,
+      "jobs": 0,
+      "signals": 0,
+      "lessons": 0,
+      "feeds": 40,
+      "work": 1331
+    },
+    "last_star_frame": 30105,
+    "last_star": {
+      "tier": 10,
+      "stars": 40,
+      "taps": 2434,
+      "feeds": 40,
+      "bonds": 37,
+      "shipments": 17,
+      "scans": 15,
+      "work": 3944,
+      "choices": [
+        1,
+        1,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "isolated_audio_peak": {
+    "silence": 0,
+    "mine": 0.039917,
+    "sale": 0.077514,
+    "drill": 0.109607,
+    "meal": 0.092247
+  }
+}

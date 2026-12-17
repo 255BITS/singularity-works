@@ -1,0 +1,46 @@
+{
+  "name": "weather",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "d451b71d24cdd6d32150ac59ba6b9775919b2f1a327e4f49524791b270b7c8ac",
+  "selected_step": 800,
+  "w1_initial": 0.416257,
+  "w1": 0.008765,
+  "mean_prior_change": 0.08593,
+  "reference": [
+    [
+      0.9203250408172607,
+      -0.14108282327651978
+    ],
+    [
+      0.22258201241493225,
+      -0.701194167137146
+    ],
+    [
+      0.10873006284236908,
+      -0.3995209336280823
+    ],
+    [
+      0.1373392641544342,
+      -0.573083758354187
+    ],
+    [
+      -0.8189807534217834,
+      0.8833197355270386
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 1850,
+  "calibration_mean_shift": 0.0089382,
+  "before_calibration": "27cd17df03d914aaeac4c35367e78c347550eae0bbccfd85681c5b240ebbfb41",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 1850
+}

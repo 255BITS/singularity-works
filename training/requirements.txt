@@ -1,0 +1,6 @@
+# CPU build used for the exported models
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+numpy==2.5.5
+nbtlib==2.0.4
+particlegan @ git+https://github.com/255BITS/ParticleGAN.git@03ab6ad137bbc519f9ebe3217d55690718a15888

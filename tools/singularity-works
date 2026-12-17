@@ -1,0 +1,25 @@
+#!/bin/bash
+# Direct launch, using the profile's pinned build and its isolated world.
+set -u
+umask 077
+launcher="$HOME/.local/opt/horizon/horizon-launcher"
+profile=singularity-hunger
+world=Hunger
+marker=SW-2
+if [[ ${1:-} == --classic ]]; then
+    profile=singularity-works
+    world=Singularity
+    marker=SW-1
+fi
+game="$HOME/.local/share/horizon/instances/$profile"
+cd "$HOME/.local/opt/horizon" || exit 1
+if [[ -s "$game/horizon-mods/singularity_works.hmod" &&
+      -s "$game/saves/$world/level.dat" ]] &&
+   grep -qx "$marker" "$game/saves/$world/horizon-mod-data/singularity_works/island.txt" &&
+   grep -qx 'mod.singularity_works:true' "$game/horizon-mods.txt"; then
+    if "$launcher" play --instance "$profile" --version nightly-2026-12-13-7ec3f5b --world "$world"; then
+        exit 0
+    fi
+fi
+# Account reauthentication and diagnostics stay with the official launcher.
+exec "$launcher"

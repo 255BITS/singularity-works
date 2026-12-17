@@ -1,0 +1,11 @@
+id = "singularity_works"
+name = "Singularity Works"
+version = "1.6.0"
+description = "Feed Pip by hand. Grow a living drill and 1,024 mining tendrils. Take a 65,536-block planet apart together."
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "5876cdc5d25ecfd14ee10deb7d8c933b7763f9530b600f13f03ccbaddc7d8d0724b6a3fec22c0342a8503b9e281ad5af28852c03b74d745205e0b1be5b035e80"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

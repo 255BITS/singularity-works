@@ -1,0 +1,46 @@
+{
+  "name": "grip",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "a502fe372d7d03e9615bfce07484bc4ea86c8728f07da7484094994cdc9b06f3",
+  "selected_step": 4600,
+  "w1_initial": 0.445439,
+  "w1": 0.016417,
+  "mean_prior_change": 0.091336,
+  "reference": [
+    [
+      0.6272284388542175,
+      0.6288984417915344
+    ],
+    [
+      0.4852275252342224,
+      -0.5879822373390198
+    ],
+    [
+      0.2227115035057068,
+      -0.6112087368965149
+    ],
+    [
+      0.40679511427879333,
+      -0.6141344904899597
+    ],
+    [
+      -0.614929735660553,
+      0.36762917041778564
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "calibration_mean_shift": 0.0188145,
+  "before_calibration": "0ed2260c299b7701760542e1812f83685d2bd10079e627e5d43a952dc0309c29",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

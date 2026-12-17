@@ -1,0 +1,369 @@
+{
+  "title": "Singularity Works 1.6.0 · A Hand of Your Own",
+  "game_sha256": "f78e06eb4e3cd71ca4d480121e6a11e1b6a465f2cac3b397887b1be39148a656",
+  "mod_sha256": "b7df9b4a0014654f2999206b5c1171f18faa63e5f365f168876987fa6d2e0d94",
+  "platform": "Bazzite / Radeon 760M / Gamescope headless / Vulkan",
+  "horizon": "nightly-2026-12-13-7ec3f5b",
+  "display": {
+    "width": 3840,
+    "height": 2160,
+    "refresh_hz": 60,
+    "streaming_measured": false,
+    "other_gpu_activity_percent_before_garden": 69
+  },
+  "real_time": {
+    "StrikeNest": {
+      "view": "Quarry with 128 eyes",
+      "seconds": 5.01,
+      "frames": 285,
+      "avg_fps": 56.93,
+      "low_1pct_fps": 29.29,
+      "p50_ms": 16.68,
+      "p99_ms": 33.99,
+      "max_ms": 34.26,
+      "cpu_avg_ms": 5.38,
+      "gpu_avg_ms": 6.21
+    },
+    "StrikeBeam": {
+      "view": "World Eater firing",
+      "seconds": 5.01,
+      "frames": 301,
+      "avg_fps": 60.12,
+      "low_1pct_fps": 59.41,
+      "p50_ms": 16.67,
+      "p99_ms": 16.8,
+      "max_ms": 16.86,
+      "cpu_avg_ms": 4.33,
+      "gpu_avg_ms": 5.97
+    },
+    "BlossomHive": {
+      "view": "Garden with 1,024 eyes",
+      "seconds": 5.02,
+      "frames": 282,
+      "avg_fps": 56.19,
+      "low_1pct_fps": 31.05,
+      "p50_ms": 16.73,
+      "p99_ms": 32.02,
+      "max_ms": 32.44,
+      "cpu_avg_ms": 10.23,
+      "gpu_avg_ms": 8.57
+    },
+    "BlossomFire": {
+      "view": "Garden jaw held",
+      "seconds": 4.98,
+      "frames": 253,
+      "avg_fps": 50.76,
+      "low_1pct_fps": 30.0,
+      "p50_ms": 16.88,
+      "p99_ms": 33.06,
+      "max_ms": 33.85,
+      "cpu_avg_ms": 12.13,
+      "gpu_avg_ms": 9.37
+    },
+    "BlossomCore": {
+      "view": "Exposed core",
+      "seconds": 5.01,
+      "frames": 292,
+      "avg_fps": 58.29,
+      "low_1pct_fps": 31.56,
+      "p50_ms": 16.69,
+      "p99_ms": 31.52,
+      "max_ms": 32.03,
+      "cpu_avg_ms": 10.49,
+      "gpu_avg_ms": 8.53
+    },
+    "BlossomOrbit": {
+      "view": "Sky bridge with 1,024 eyes",
+      "seconds": 5.01,
+      "frames": 253,
+      "avg_fps": 50.55,
+      "low_1pct_fps": 29.07,
+      "p50_ms": 16.75,
+      "p99_ms": 34.05,
+      "max_ms": 34.78,
+      "cpu_avg_ms": 6.42,
+      "gpu_avg_ms": 6.34
+    },
+    "BlossomTool": {
+      "view": "Sky jaw with 1,024 eyes",
+      "seconds": 5.0,
+      "frames": 253,
+      "avg_fps": 50.59,
+      "low_1pct_fps": 29.41,
+      "p50_ms": 16.74,
+      "p99_ms": 33.75,
+      "max_ms": 34.31,
+      "cpu_avg_ms": 6.65,
+      "gpu_avg_ms": 6.6
+    },
+    "ContinuityBore": {
+      "view": "Sixth sky from 1.4 with 128 eyes",
+      "seconds": 4.99,
+      "frames": 300,
+      "avg_fps": 60.1,
+      "low_1pct_fps": 56.68,
+      "p50_ms": 16.67,
+      "p99_ms": 16.88,
+      "max_ms": 19.1,
+      "cpu_avg_ms": 5.35,
+      "gpu_avg_ms": 6.24
+    }
+  },
+  "real_time_gameplay": {
+    "island_cuts_while_firing": 791,
+    "platform_and_surface_drilled": 1171,
+    "planet_eaten_after_last_upgrade": 65536,
+    "migrated_sky": 6,
+    "migrated_garden_drilled": 723
+  },
+  "tests": {
+    "passed": 98,
+    "failed": 0,
+    "ignored": 2,
+    "charged_island_cuts": 50,
+    "charged_depth_layers": 4,
+    "charged_garden_cuts": [
+      50,
+      60,
+      72,
+      88
+    ],
+    "visible_cuts": 249,
+    "targeting_sample": 256,
+    "sky_64_mining_ticks_auto": 25,
+    "sky_64_mining_ticks_drill": 12,
+    "sky_64_return_ticks": 34,
+    "networks": 32,
+    "reference_pairs": 49152,
+    "max_absolute_error": 5.96e-07
+  },
+  "video": {
+    "size_bytes": 89471053,
+    "sha256": "f971f41da187756b1a7cd9fde1837b906d9e88c44b041ae9b29aabb1225c97ac",
+    "frames": 2681,
+    "duration_seconds": 89.367,
+    "fps": 30,
+    "chapters": 13,
+    "studio_build": true,
+    "playback_speed": 1,
+    "recorded_drill_sweeps": [
+      {
+        "name": "Drill",
+        "tips": 1,
+        "requested_hold_seconds": 4.31,
+        "accepted_cuts": 9
+      },
+      {
+        "name": "Twin jaw",
+        "tips": 2,
+        "requested_hold_seconds": 4.31,
+        "accepted_cuts": 15
+      },
+      {
+        "name": "Fang",
+        "tips": 4,
+        "requested_hold_seconds": 4.31,
+        "accepted_cuts": 49
+      },
+      {
+        "name": "Ripper",
+        "tips": 8,
+        "requested_hold_seconds": 4.31,
+        "accepted_cuts": 84
+      },
+      {
+        "name": "Maw",
+        "tips": 16,
+        "requested_hold_seconds": 4.31,
+        "accepted_cuts": 137
+      },
+      {
+        "name": "Crusher",
+        "tips": 32,
+        "requested_hold_seconds": 4.31,
+        "accepted_cuts": 189
+      },
+      {
+        "name": "Rift",
+        "tips": 64,
+        "requested_hold_seconds": 4.31,
+        "accepted_cuts": 332
+      },
+      {
+        "name": "World Eater",
+        "tips": 128,
+        "requested_hold_seconds": 6.38,
+        "accepted_cuts": 510
+      }
+    ]
+  },
+  "controller_run": {
+    "frames": 14900,
+    "rate": 20,
+    "ticks": 14900,
+    "seconds": 745.0,
+    "inputs": 214,
+    "first_unlock_hand_cuts": 16,
+    "garden": [
+      {
+        "frame": 3467,
+        "tips": 128,
+        "removed": 0,
+        "drilled": 0,
+        "swallowed": 0,
+        "in_flight": 0,
+        "blocks_visible_to_client": 65536,
+        "materials": 22,
+        "replication_lag": 0
+      },
+      {
+        "frame": 3636,
+        "tips": 128,
+        "removed": 1512,
+        "drilled": 973,
+        "swallowed": 767,
+        "in_flight": 745,
+        "blocks_visible_to_client": 64028,
+        "materials": 22,
+        "replication_lag": 4
+      },
+      {
+        "frame": 3775,
+        "tips": 128,
+        "removed": 2525,
+        "drilled": 1446,
+        "swallowed": 2176,
+        "in_flight": 349,
+        "blocks_visible_to_client": 63015,
+        "materials": 22,
+        "replication_lag": 4
+      },
+      {
+        "frame": 4003,
+        "tips": 256,
+        "removed": 5428,
+        "drilled": 3454,
+        "swallowed": 4650,
+        "in_flight": 778,
+        "blocks_visible_to_client": 60116,
+        "materials": 22,
+        "replication_lag": 8
+      },
+      {
+        "frame": 4691,
+        "tips": 512,
+        "removed": 19509,
+        "drilled": 12154,
+        "swallowed": 18289,
+        "in_flight": 1220,
+        "blocks_visible_to_client": 46079,
+        "materials": 22,
+        "replication_lag": 52
+      },
+      {
+        "frame": 5186,
+        "tips": 1024,
+        "removed": 38113,
+        "drilled": 23056,
+        "swallowed": 35955,
+        "in_flight": 2158,
+        "blocks_visible_to_client": 27455,
+        "materials": 22,
+        "replication_lag": 32
+      },
+      {
+        "frame": 5794,
+        "tips": 1024,
+        "removed": 65536,
+        "drilled": 34321,
+        "swallowed": 65536,
+        "in_flight": 0,
+        "blocks_visible_to_client": 0,
+        "materials": 0,
+        "replication_lag": 0
+      },
+      {
+        "frame": 5930,
+        "tips": 1024,
+        "removed": 65536,
+        "drilled": 34321,
+        "swallowed": 65536,
+        "in_flight": 0,
+        "blocks_visible_to_client": 0,
+        "materials": 0,
+        "replication_lag": 0
+      }
+    ],
+    "drill_total": 34321,
+    "tip_total": 31215,
+    "drill_percent": 52.37,
+    "sky_checks": [
+      {
+        "sky": 0,
+        "frame": 5972,
+        "blocks": 1024,
+        "removed": 0
+      },
+      {
+        "sky": 1,
+        "frame": 6765,
+        "blocks": 1024,
+        "removed": 0
+      },
+      {
+        "sky": 2,
+        "frame": 7683,
+        "blocks": 1024,
+        "removed": 0
+      },
+      {
+        "sky": 3,
+        "frame": 8669,
+        "blocks": 1024,
+        "removed": 0
+      },
+      {
+        "sky": 4,
+        "frame": 9716,
+        "blocks": 1024,
+        "removed": 0
+      },
+      {
+        "sky": 5,
+        "frame": 10631,
+        "blocks": 1024,
+        "removed": 0
+      },
+      {
+        "sky": 6,
+        "frame": 11461,
+        "blocks": 1024,
+        "removed": 0
+      },
+      {
+        "sky": 7,
+        "frame": 12493,
+        "blocks": 1024,
+        "removed": 0
+      },
+      {
+        "sky": 8,
+        "frame": 13511,
+        "blocks": 1024,
+        "removed": 0
+      }
+    ],
+    "sky_rounds": 90,
+    "outcomes": 2
+  },
+  "island_route": {
+    "removed": 16994,
+    "remaining": 1120,
+    "player_delivered": 3584,
+    "floor_height": 83.0,
+    "returned_height": 97.0,
+    "stick": true,
+    "tendril_total": 6983,
+    "pip_total": 6427
+  }
+}

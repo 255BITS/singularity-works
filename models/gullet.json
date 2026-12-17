@@ -1,0 +1,46 @@
+{
+  "name": "gullet",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "c375c789387c4181492656dbe467fba2a022e6c5f6d379d8bf9167e824bb2ac2",
+  "selected_step": 4500,
+  "w1_initial": 0.316483,
+  "w1": 0.010991,
+  "mean_prior_change": 0.096444,
+  "reference": [
+    [
+      0.6557594537734985,
+      -0.10626521706581116
+    ],
+    [
+      -0.402724027633667,
+      -0.6627077460289001
+    ],
+    [
+      -0.06609435379505157,
+      -0.3692973554134369
+    ],
+    [
+      0.04533460736274719,
+      -0.5106194615364075
+    ],
+    [
+      -0.12951329350471497,
+      0.9913670420646667
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2350,
+  "calibration_mean_shift": 0.0068441,
+  "before_calibration": "b8d04f39a939685f22bd685c92788692fadab67b850575753437a9ce9f6e8b3b",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2350
+}

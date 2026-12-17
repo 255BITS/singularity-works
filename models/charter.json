@@ -1,0 +1,46 @@
+{
+  "name": "charter",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "b5e36e23334df14d823e08bd2750bbba3e2e2cf70466ff740f4bd80e9187580d",
+  "selected_step": 5600,
+  "w1_initial": 0.418085,
+  "w1": 0.019573,
+  "mean_prior_change": 0.069926,
+  "reference": [
+    [
+      0.8621228933334351,
+      0.34153395891189575
+    ],
+    [
+      -0.7030905485153198,
+      -0.9584066867828369
+    ],
+    [
+      -0.11212941259145737,
+      -0.2839532494544983
+    ],
+    [
+      -0.5640311241149902,
+      -0.7304395437240601
+    ],
+    [
+      -0.08138260990381241,
+      0.5444648265838623
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2350,
+  "calibration_mean_shift": 0.007253,
+  "before_calibration": "7e9d1f000c58927df602f730bfed23ab1933472da93c4f92f389978d566c7f35",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2350
+}

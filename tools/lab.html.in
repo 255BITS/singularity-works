@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Inside Pip · Singularity Works</title>
+<style>
+*{box-sizing:border-box}body{--mint:#6eeed2;--gold:#ffce87;--pale:#f5f4ed;--muted:#b2c0d3;--line:#2d3b51;--navy:#0b1220;background:var(--navy);color:var(--pale);margin:0;font:17px/1.47 Lato,"Segoe UI",system-ui,sans-serif}main{max-width:1220px;margin:auto;padding:36px 4.4% 48px}header,section,.rail,.controls,.split,.bar{display:flex;align-items:center;justify-content:space-between;gap:14px}header{padding-bottom:22px;border-bottom:1px solid var(--line)}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.17em;color:var(--mint)}h1,h2,h3,p{margin:0}h1{font-size:42px;letter-spacing:-.034em;line-height:1.19}h2{font-size:28px;letter-spacing:-.025em}h3{font-size:16px}section{align-items:stretch;margin-top:24px;gap:4%}.left{flex:1 1 50%;min-width:0}.right{flex:1 1 46%;min-width:0;display:flex;flex-direction:column;gap:17px}.split{align-items:stretch;flex-wrap:wrap}button,select{font:inherit;color:inherit;background:#142034;border:1px solid #344760;border-radius:8px;padding:9px 14px;cursor:pointer;transition:background .12s}button:hover,select:hover{background:#213651}button[aria-pressed=true],#draw{color:#082233;background:var(--mint);border-color:var(--mint);font-weight:800}button:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:3px}select{width:min(37vw,355px);font-weight:bold}canvas{width:100%;height:auto;display:block;aspect-ratio:1/1;background:#0e192b;border:1px solid var(--line);border-radius:12px}.controls{gap:7px;flex-wrap:wrap;margin-top:9px}.controls button{flex:1 1 auto;font-size:15px;padding:9px}.controls:empty{display:none;margin:0}.bar{position:relative;display:grid;grid-template-columns:minmax(100px,31%) minmax(0,1fr) 56px;gap:10px;font-size:15px;padding:4px 0}.bar i{background:#23354b;height:8px;border-radius:3px;overflow:hidden}.bar b{display:block;background:var(--mint);height:100%}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}.caption{color:var(--muted);font-size:15px}.number{font:500 15px/1.5 ui-monospace,monospace;font-variant-numeric:tabular-nums}.box{border:1px solid var(--line);padding:16px 20px;background:#121e31;border-radius:12px}.box strong{display:block;margin:4px 0 6px;font-size:24px;color:var(--gold);line-height:1.24}#draw{padding:12px 20px}#ver{display:flex;gap:5px}#ver button{font-size:14px;padding:7px 10px;white-space:nowrap}#ver button:first-child[aria-pressed=true]{background:#ffa1af;color:#381324;border-color:#ffa1af}#foot{padding-top:21px;border-top:1px solid var(--line);margin-top:25px;font-size:14px;color:var(--muted)}#foot summary{cursor:pointer;color:var(--pale);font-weight:bold;font-size:16px}#foot p{margin-top:12px;max-width:920px}#score{font-size:17px;font-variant-numeric:tabular-nums;font-weight:700;color:var(--pale)}#buttons{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}#buttons button{font-size:14px;padding:6px 11px}.rail{margin:0 0 14px}.rail .caption{font-size:14px}.hint{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between}#hash{overflow-wrap:anywhere;font-size:12px}#readout{color:var(--muted);font-size:13px}.result{margin:5px 0 11px}#progress{border-top:1px solid var(--line);padding-top:12px}#pct{color:var(--mint)}#ask{margin-bottom:8px}.smile{display:inline-block;color:var(--gold);font-size:40px;font-family:system-ui,sans-serif;line-height:1.05;vertical-align:2px;transform:rotate(-9deg)}
+@media(max-width:890px){main{padding:24px 4%}.rail{flex-wrap:wrap}.right{gap:13px}section{gap:3%}h1{font-size:32px}#draw{padding:10px}#readout{font-size:11px}}
+@media(max-width:730px){header{flex-direction:column;align-items:start}select{width:100%}section{display:grid;grid-template-columns:100%;gap:17px;margin-top:16px}.right{display:contents}.left{order:2}#intro{order:0}#choose{order:1}#sample{order:3}#bars{order:4}#progress{order:5}#buttons{display:none}.rail{margin-bottom:9px}canvas{width:min(100%,410px);margin:auto}h2{font-size:24px}.box{padding:13px 16px}.smile{font-size:32px}}
+</style>
+<main>
+<header><div><div class="eyebrow">SINGULARITY WORKS　 /　 PARTICLEGAN</div><h1>Inside Pip <span class="smile" aria-hidden="true">☻</span></h1></div><select aria-label="Choose a generator" id="model"></select></header>
+<div id="buttons" aria-label="Featured models"></div>
+<section>
+<div class="left">
+<div class="rail"><div class="caption">1,536 learned particles</div><div id="ver"><button id="before">Earlier</button><button id="after">In game</button></div></div>
+<canvas width="1024" height="1024" role="img" aria-label="Generator output pairs with the sampled row in gold"></canvas>
+<div class="hint caption"><span>Gold marks the sampled particle</span><span>Range ±1.15</span></div>
+</div>
+<div class="right">
+<div id="intro"><h2 id="title"></h2><p id="desc" class="caption"></p></div>
+<div id="choose"><h3 id="ask"></h3><div class="controls" id="contexts"></div></div>
+<div id="sample" class="box"><div class="eyebrow" id="event"></div><strong id="action" aria-live="polite"></strong><div id="readout" class="number result"></div><button id="draw">Draw again →</button></div>
+<div id="bars"></div>
+<div id="progress"><div class="split"><h3>Held-out error</h3><strong id="pct"></strong></div><div id="score"></div><p class="caption" id="scale"></p></div>
+</div>
+</section>
+<details id="foot"><summary>How to read this</summary>
+<p>This page runs the actual generator weights in your browser. The two hidden layers turn a learned row into the point on the graph. Each dot has the same probability before conditioning. On decision models, pick a situation to isolate a column of dots. The bars count every eligible particle, so small differences are visible even for rare reactions.</p>
+<p>Change weights to compare both models on the same sample key. Version 1.3 is the baseline for returning roles. The eight new roles use the snapshot after 200 training steps. The reported error averages projected Wasserstein distance over 83 directions on 786,432 fresh target samples. A smaller number means a closer fit to the intended pattern.</p>
+<p>Sample keys here count button presses. The game uses keys from actual events, then checks the situation, inventory or terrain before applying any action. This viewer runs locally and has no access to a game or save.</p>
+<p id="hash" class="number"></p>
+</details>
+</main>
+<script>
+'use strict';
+const models=@@WEIGHTS@@;
+const byId=id=>document.getElementById(id),names=models.map(r=>r.name);
+const title=s=>s[0].toUpperCase()+s.slice(1);
+const states=['First hunger','Reaching','Stripping land','Devouring'];
+const needs=['Mining','Pickup','Drone work','Long reach'];
+const foods=['Copper','Quartz','Coal','Amethyst'];
+const plans=['Rush','Pull','Rescue','Smile'];
+const decision={
+  forage:['How hungry is Pip?',states,['Craved item','Large stack','Held item','Small stack'],'Pip scores your real stacks. Early on it usually takes what it wants. Later, even the last item in a stack looks good.'],
+  prospector:['What can the tendril see?',['High ground','Deep cut','Exposed ore','Craved ore'],['Level the top','Dig deeper','Chase ore','Seek the order'],'This choice changes which exposed block an eye tries to remove. Travel distance and protected builds still matter.'],
+  approval:['Which choice has been rewarded most?',plans,plans,'Pip predicts a bonus from your recent choices. Late in the game, the masks start voting for one another.'],
+  appetite:['Which family has Pip tasted most?',foods,foods,'Six recent tastes shape the next request. The available minerals change as Pip grows. A repeated request can be drawn again.'],
+  reflex:['Where is the offering?',['Lower left','Lower right','Upper left','Upper right'],['Lower left','Lower right','Upper left','Upper right'],'A reaching arm can cross the mouth from the far side. Its grip stays with the same block as you turn.'],
+  instinct:['What does your workshop need?',needs,needs,'A matching meal can briefly improve digging, pickup, drone speed or reach. A strong reaction keeps that boost alive longer.'],
+  reach:['Where did this block come from?',['Hand','Pack','Drone rack','Ground'],null,'Pip takes time to inspect a gift. Compare it with a block already loaded on a drone. Grip adds a smaller timing variation.'],
+  pull:['How hungry is Pip?',states,null,'A stronger pull shortens the return trip, accelerates pack raids and helps tear out the island.'],
+  rapture:['What just happened?',['Meal','Machine','Favorite','Growth'],null,'This sample sets the strength of the squeeze, grin and purr. Stronger reactions produce more aftershocks.']
+};
+const effects={
+ grip:['Closing pressure','Twist'],writhe:['Fold','Phase'],tendril:['Curl','Reach'],pulse:['Pace','Depth'],
+ fracture:['Sideways impulse','Lift'],swarm:['Bank','Lift'],weather:['Effect','Duration'],geode:['Ore family','Grade'],
+ charter:['Portion','Boost'],chord:['Low voice','High voice']
+};
+let current=2,ver=1,context=0,key=1n;
+const f=Math.fround,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),group=x=>clamp(Math.trunc(f(f(x*f(1.6666666))+2)),0,3);
+function evaluate(row,version){
+ const code=atob(row.data[version]),bytes=Uint8Array.from(code,c=>c.charCodeAt(0)),view=new DataView(bytes.buffer);
+ if(view.getUint32(0)!==0x50474e31||view.getUint16(4,true)!==32||view.getUint16(6,true)!==1536)throw Error('Invalid generator');
+ const p=Float32Array.from({length:(bytes.length-8)/4},(_,i)=>view.getFloat32(8+4*i,true));
+ const step=(a,base,out,hidden)=>{
+  const b=new Float32Array(out);
+  for(let i=0;i<out;i++){
+   let v=p[base+out*a.length+i];
+   for(let j=0;j<a.length;j++) v=f(v+f(p[base+i*a.length+j]*a[j]));
+   b[i]=hidden&&v<0?f(v*f(.2)):v;
+  }
+  return b;
+ };
+ return Array.from({length:1536},(_,i)=>{
+  const a=step(p.subarray(2*i,2*i+2),3072,32,true);
+  const b=step(a,3168,32,true);
+  const [x,y]=step(b,4224,2,false);
+  return [clamp(x,-1.15,1.15),clamp(y,-1.15,1.15),i];
+ });
+}
+const u=n=>BigInt.asUintN(64,n);
+function hash(n){
+ n=u(n+0x9e3779b97f4a7c15n);
+ n=u((n^(n>>30n))*0xbf58476d1ce4e5b9n);
+ n=u((n^(n>>27n))*0x94d049bb133111ebn);
+ return n^(n>>31n);
+}
+function graph(pts,pick,conditional){
+ const c=document.querySelector('canvas').getContext('2d');
+ const pos=x=>512+404*x;
+ c.clearRect(0,0,1024,1024);
+ c.lineWidth=2;
+ for(let n=-4;n<=4;n++){
+  let v=pos(n/4);
+  c.strokeStyle=n===0?'#37465a':'#1d2e43';
+  c.beginPath();c.moveTo(30,v);c.lineTo(994,v);c.moveTo(v,30);c.lineTo(v,994);c.stroke();
+ }
+ const pen=ver?'#6eeed2':'#ffa1af';
+ if(conditional){
+  c.fillStyle=pen+'10';
+  c.fillRect(pos(-1.2+context*.6),28,404*.6,968);
+ }
+ for(const [x,y] of pts){
+  c.fillStyle=!conditional||group(x)===context?pen+'b0':'#6f859a65';
+  c.beginPath();c.arc(pos(x),pos(-y),conditional?4.2:3.7,0,2*Math.PI);c.fill();
+ }
+ c.beginPath();c.arc(pos(pick[0]),pos(-pick[1]),15,0,2*Math.PI);
+ c.fillStyle='#0c1626';c.fill();c.strokeStyle='#ffce87';c.lineWidth=5;c.stroke();
+ c.fillStyle='#ffce87';c.beginPath();c.arc(pos(pick[0]),pos(-pick[1]),6,0,2*Math.PI);c.fill();
+}
+function bar(name,n,tag){
+ const r=document.createElement('div');r.className='bar';
+ const label=document.createElement('span');label.textContent=name;
+ const track=document.createElement('i'),v=document.createElement('b');
+ v.style.width=(n*100)+'%';track.append(v);
+ const end=document.createElement('span');end.textContent=tag;
+ r.append(label,track,end);byId('bars').append(r);
+}
+const percent=n=>(100*n).toFixed(1)+'%';
+const signed=n=>(n>=0?'+':'')+n.toFixed(3);
+// Translate the highlighted row using the same transforms as the mod.
+// Surface models use more than one row, so report the aggregate when
+// appropriate. The other dimensions of a world position depend on its seed.
+function example(name,x,y,pts){
+ const pair=(a,b)=>signed(a)+' / '+signed(b);
+ const radius=Math.hypot(x,y);
+ const angle=(a,b)=>((Math.atan2(b,a)*180/Math.PI+360)%360);
+ const sector=(a,b)=>Math.round(angle(a,b)/9)%40;
+ const ray=(a,b)=>Math.round(Math.atan2(Math.abs(a),b)*16/Math.PI);
+ const middle=points=>points.map(([a,b])=>Math.hypot(a,b)).sort((a,b)=>a-b)[points.length>>1].toFixed(3);
+ const degrees=(a,b)=>Math.round(angle(a,b))%360+'°';
+ const seconds=t=>(t/20).toFixed(2)+' s';
+ switch(name){
+  case 'charter':return 'Up to '+(x<-.36?2:x<.36?4:8)+' blocks · '+seconds(Math.max(66,Math.round(96+48*y)))+' base boost';
+  case 'grip':return (142+12*y).toFixed(1)+' Hz strike · '+(69+5*x).toFixed(1)+' Hz bass';
+  case 'writhe':return (.89+.21*x).toFixed(2)+'× playback · '+signed(y*4.2)+' s into the worm trace';
+  case 'tendril':return (Math.atan(.195+.019*y)*180/Math.PI).toFixed(1)+'° rim search · '+Math.round(((Math.PI*x+2.399963229728653)*180/Math.PI+360)%360)+'° first ray';
+  case 'gaze':return radius<.2?'Too close to the center':degrees(x,y)+' around the mask';
+  case 'pulse':return (1/(.66+.13*x)).toFixed(2)+' s per feeding pulse';
+  case 'dentition':return (y>0?'Upper':'Lower')+' arch · slot '+(1+clamp(Math.trunc((x+1)*9),0,17))+' of 18 at full size';
+  case 'gullet':return 'Fold '+(sector(x,y)+1)+' of 40 · median radius '+middle(pts.filter(([a,b])=>sector(a,b)===sector(x,y)));
+  case 'bloom':return 'Heart outline · median radius '+middle(pts.filter(([a,b])=>ray(a,b)===ray(x,y)));
+  case 'chord':return [x,y].map(v=>['C','D','E','G','A'][clamp(Math.round(f(f(v/f(.45))+2)),0,4)]).join('  +  ');
+  case 'geode':return ['Coal','Quartz','Copper','Amethyst'][group(x)]+' near the surface · '+Math.trunc(f(34+f(13*y)))+' seam samples';
+  case 'vein':return signed(2.6*y)+' blocks vertically before rounding';
+  case 'fracture':return pair(x,y+.49)+' chip impulse';
+  case 'swarm':return (1.41+.38*y).toFixed(2)+' blocks from a Garden finger';
+  case 'weather':return needs[group(x)]+' · '+seconds(Math.round(f(110+f(53*y))));
+  case 'roots':return (3.05+x).toFixed(2)+' blocks of sideways bend at the shoulder';
+  case 'resonance':return (radius*1.32).toFixed(2)+' block radii at the end of the trail';
+  case 'vortex':return degrees(x,y)+' around the bite before rotation';
+  case 'lattice':return (radius*1.02).toFixed(2)+' body radii at the start of a burst';
+  case 'aurora':return (13.4+12*y).toFixed(1)+' blocks above the nest before sway';
+  case 'nursery':return signed(10.5*x)+' blocks across the pinwheel before rounding';
+  case 'rift':return pair(10*x,7.4*y)+' offset in the last sky';
+  case 'eclipse':return (1.27*radius).toFixed(2)+' ring radii from the center';
+  default:throw Error('Missing transform for '+name);
+ }
+}
+function update(){
+ const row=models[current],name=row.name,d=decision[name];
+ row.points??={};
+ const pts=row.points[ver]??=evaluate(row,ver);
+ const eligible=d?pts.filter(v=>group(v[0])===context):pts;
+ const idx=hash(key^(BigInt(row.index+1)<<54n))%BigInt(eligible.length);
+ const pt=eligible[Number(idx)],[x,y,i]=pt;
+ graph(pts,pt,!!d);
+ for(const btn of document.querySelectorAll('#buttons button'))btn.setAttribute('aria-pressed',String(btn.textContent===title(name)));
+ for(const [j,btn] of Array.from(byId('contexts').children).entries())btn.setAttribute('aria-pressed',String(j===context));
+ byId('before').textContent=row.baseline==='1.3.0'?'Version 1.3':'Step 200';
+ byId('before').setAttribute('aria-pressed',String(!ver));byId('after').setAttribute('aria-pressed',String(!!ver));
+ byId('title').textContent=title(name);
+ byId('desc').textContent=d?d[3]:row.job;
+ byId('event').textContent=d?'PIP’S RESPONSE':'IN THE GAME';
+ byId('readout').textContent='Row '+i+'     ('+signed(x)+', '+signed(y)+')';
+ byId('bars').replaceChildren();
+ const set=t=>byId('action').textContent=t;
+ const heading=document.createElement('h3');
+ if(d&&d[2]){
+  set(d[2][group(y)]);
+  heading.textContent='Chances across '+eligible.length+' eligible particles';byId('bars').append(heading);
+  d[2].forEach((name,k)=>{const p=eligible.filter(v=>group(v[1])===k).length/eligible.length;bar(name,p,percent(p))});
+ }else if(d){
+  const strength=n=>clamp((n+1)/2,0,1),s=strength(y);
+  if(name==='reach')set((.05*(3+s*9)).toFixed(2)+' s before grip adjustment');
+  if(name==='rapture')set((1+Math.floor(s*3.1))+' aftershock'+(s<1/3.1?'':'s')+' · '+percent(s)+' intensity');
+  if(name==='pull')set(percent(.44*s)+' shorter return phase');
+  const values=eligible.map(v=>strength(v[1])).sort((a,b)=>a-b);
+  heading.textContent='Strength across '+values.length+' eligible particles';byId('bars').append(heading);
+  for(const [label,n] of [['Low (10%)',.1],['Median',.5],['High (90%)',.9]]){
+   const v=values[Math.round(n*(values.length-1))];bar(label,v,percent(v));
+  }
+ }else{
+  set(example(name,x,y,pts));
+  (effects[name]||['Horizontal','Vertical']).forEach((s,i)=>bar(s,(pt[i]+1.15)/2.30,signed(pt[i])));
+ }
+ const [old,last]=row.score;
+ byId('pct').textContent=percent(1-last/old)+' lower';
+ byId('score').textContent=old.toFixed(6)+' → '+last.toFixed(6);
+ byId('scale').textContent=byId('before').textContent+' compared with the shipped generator. Lower is closer to the target.';
+ byId('hash').textContent='Shipped SHA-256   '+row.digest;
+}
+function select(i){
+ current=i;context=0;key=1n;byId('model').value=i;
+ const d=decision[models[i].name],controls=byId('contexts');
+ controls.replaceChildren();byId('choose').hidden=!d;
+ byId('ask').textContent=d?d[0]:'';
+ if(d)d[1].forEach((s,j)=>{
+  const b=document.createElement('button');b.textContent=s;b.onclick=()=>{context=j;update()};controls.append(b);
+ });
+ update();
+}
+for(let c=0;c<4;c++){
+ const opt=document.createElement('optgroup');opt.label=['Hunger and reach','Anatomy and voice','Mining and machines','Light and orbit'][c];
+ models.slice(8*c,8*c+8).forEach((row,j)=>opt.append(new Option(title(row.name)+'  ·  '+row.detail,c*8+j)));
+ byId('model').append(opt);
+}
+for(const n of ['tendril','writhe','grip','swarm','pulse','prospector','forage','rapture','approval']){
+ const b=document.createElement('button');b.textContent=title(n);b.onclick=()=>select(names.indexOf(n));byId('buttons').append(b);
+}
+byId('model').onchange=e=>select(Number(e.target.value));
+byId('before').onclick=()=>{ver=0;update()};
+byId('after').onclick=()=>{ver=1;update()};
+byId('draw').onclick=()=>{key++;update()};
+const openModel=()=>select(names.indexOf(names.includes(location.hash.slice(1))?location.hash.slice(1):'forage'));
+window.addEventListener('hashchange',openModel);
+openModel();
+</script>
+</html>

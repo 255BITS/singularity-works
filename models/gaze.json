@@ -1,0 +1,46 @@
+{
+  "name": "gaze",
+  "recipe": "unified_v20",
+  "trained_steps": 2400,
+  "batch_size": 64,
+  "sha256": "4674d0eb47a0c078e100188426f8a291f654eb68d5082d6925f70fb68c8ba89d",
+  "selected_step": 2400,
+  "w1_initial": 0.433093,
+  "w1": 0.008921,
+  "mean_prior_change": 0.094642,
+  "reference": [
+    [
+      0.811194896697998,
+      -0.2660585939884186
+    ],
+    [
+      -0.47756361961364746,
+      -0.7947470545768738
+    ],
+    [
+      0.1547088921070099,
+      -0.6172316074371338
+    ],
+    [
+      -0.2625274956226349,
+      -0.8197640776634216
+    ],
+    [
+      -0.2505313754081726,
+      0.8913489580154419
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "before_calibration": "d5b2add389900851bc90d5bbcd420f67ffd0097400fb0b93eb8e613f53342559",
+  "calibration_mean_shift": 0.0168409,
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "previous",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

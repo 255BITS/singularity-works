@@ -1,0 +1,46 @@
+{
+  "name": "pulse",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "443a5ea52013a60303192745c5ec92e997466232d68fb9165fb984126707a56c",
+  "selected_step": 200,
+  "w1_initial": 0.505767,
+  "w1": 0.01117,
+  "mean_prior_change": 0.063993,
+  "reference": [
+    [
+      0.9018316268920898,
+      -0.8500820398330688
+    ],
+    [
+      0.6360944509506226,
+      -0.7929226160049438
+    ],
+    [
+      0.49388396739959717,
+      -0.3829503655433655
+    ],
+    [
+      0.6065024733543396,
+      -0.5865869522094727
+    ],
+    [
+      -0.7321603298187256,
+      1.039858102798462
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "calibration_mean_shift": 0.008362,
+  "before_calibration": "9682ae5bc6533828a287d36014bdbc5e6b9e18db866a30ea19b65c5374617b71",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

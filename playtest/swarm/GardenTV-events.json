@@ -1,0 +1,137 @@
+[
+  {
+    "label": "First view",
+    "frame": 69,
+    "tick": 3856,
+    "position": [
+      0.5,
+      100.0,
+      -379.5
+    ],
+    "mass": 1335,
+    "level": 10,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 1006,
+    "drones": 128,
+    "bored": 7,
+    "drilled": 7,
+    "carried": 108,
+    "trips": 233,
+    "flight": 0,
+    "sky": 0,
+    "wish": 0,
+    "credits": 0,
+    "swallowed": 1217,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 898,
+    "torn": 296,
+    "pleased": 117,
+    "garden": {
+      "active": true,
+      "planted": true,
+      "rank": 0,
+      "cut": 0,
+      "drilled": 0,
+      "eaten": 0,
+      "tick": 0,
+      "cargo": 0,
+      "fleet": 128
+    }
+  },
+  {
+    "label": "From the surface",
+    "frame": 227,
+    "tick": 4249,
+    "position": [
+      15.5,
+      119.0,
+      -330.5
+    ],
+    "mass": 2834,
+    "level": 11,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 1006,
+    "drones": 128,
+    "bored": 7,
+    "drilled": 7,
+    "carried": 108,
+    "trips": 233,
+    "flight": 0,
+    "sky": 0,
+    "wish": 1,
+    "credits": 1024,
+    "swallowed": 2645,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 898,
+    "torn": 296,
+    "pleased": 188,
+    "garden": {
+      "active": true,
+      "planted": true,
+      "rank": 0,
+      "cut": 1743,
+      "drilled": 232,
+      "eaten": 1428,
+      "tick": 387,
+      "cargo": 315,
+      "fleet": 128
+    }
+  },
+  {
+    "label": "Flight home",
+    "frame": 262,
+    "tick": 4286,
+    "position": [
+      0.5,
+      100.0,
+      -379.5
+    ],
+    "mass": 3043,
+    "level": 11,
+    "inventory": {
+      "diamond_pickaxe": 1
+    },
+    "hand": 16,
+    "cut": 1006,
+    "drones": 128,
+    "bored": 7,
+    "drilled": 7,
+    "carried": 108,
+    "trips": 233,
+    "flight": 0,
+    "sky": 0,
+    "wish": 6,
+    "credits": 1024,
+    "swallowed": 2846,
+    "bought": 10,
+    "gifts": 4,
+    "pulled": 12,
+    "loose": 0,
+    "mined": 898,
+    "torn": 296,
+    "pleased": 196,
+    "garden": {
+      "active": true,
+      "planted": true,
+      "rank": 0,
+      "cut": 1887,
+      "drilled": 232,
+      "eaten": 1629,
+      "tick": 423,
+      "cargo": 258,
+      "fleet": 128
+    }
+  }
+]

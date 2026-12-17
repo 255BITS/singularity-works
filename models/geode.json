@@ -1,0 +1,46 @@
+{
+  "name": "geode",
+  "recipe": "unified_v20",
+  "trained_steps": 600,
+  "batch_size": 256,
+  "sha256": "8570f900778c1cd1fe7c4b876c2ab47625e7639bb8a9760ee04063f941a3d075",
+  "selected_step": 600,
+  "w1_initial": 0.499804,
+  "w1": 0.018392,
+  "mean_prior_change": 0.138533,
+  "reference": [
+    [
+      0.9044214487075806,
+      0.05780857801437378
+    ],
+    [
+      -0.3809362053871155,
+      -0.8251350522041321
+    ],
+    [
+      -0.22263526916503906,
+      -0.7122683525085449
+    ],
+    [
+      -0.35078349709510803,
+      -0.7636024355888367
+    ],
+    [
+      -0.9754080176353455,
+      0.6820189952850342
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "before_calibration": "02c970cf1588ea589d5bc36e3b462ccd3281739e83c054bdadd1f7387ba6f4f8",
+  "calibration_mean_shift": 0.0079984,
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "previous",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

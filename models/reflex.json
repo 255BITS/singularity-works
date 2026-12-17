@@ -1,0 +1,46 @@
+{
+  "name": "reflex",
+  "recipe": "unified_v20",
+  "trained_steps": 2400,
+  "batch_size": 64,
+  "sha256": "d545f2316203705014ed21e03da3c95a2d17a9925eab0daf3c0ead3b91b7e7a0",
+  "selected_step": 1400,
+  "w1_initial": 0.498189,
+  "w1": 0.010428,
+  "mean_prior_change": 0.171195,
+  "reference": [
+    [
+      0.9114794135093689,
+      0.25277307629585266
+    ],
+    [
+      -0.7967410087585449,
+      -0.9003073573112488
+    ],
+    [
+      -0.2696676552295685,
+      -0.3101045787334442
+    ],
+    [
+      -0.3109690845012665,
+      -0.4353705942630768
+    ],
+    [
+      -0.38124892115592957,
+      0.9681411385536194
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2350,
+  "before_calibration": "edbc6963405eb2694c970310efcd89fc0e2455866cbe79e9f8502475f4a9432f",
+  "calibration_mean_shift": 0.0141608,
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "previous",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2350
+}

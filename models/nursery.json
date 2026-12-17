@@ -1,0 +1,46 @@
+{
+  "name": "nursery",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "b87a560b20aefeed71f8e108105a56b652b19587711116142ce78f17d28edd89",
+  "selected_step": 5800,
+  "w1_initial": 0.292342,
+  "w1": 0.009977,
+  "mean_prior_change": 0.138638,
+  "reference": [
+    [
+      0.7821820974349976,
+      -0.16157619655132294
+    ],
+    [
+      -0.09149107336997986,
+      -0.7732963562011719
+    ],
+    [
+      -0.0667617917060852,
+      -0.3096473217010498
+    ],
+    [
+      -0.03744623064994812,
+      -0.424808531999588
+    ],
+    [
+      -0.3846234679222107,
+      0.8880557417869568
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 1250,
+  "calibration_mean_shift": 0.0052417,
+  "before_calibration": "1b9119adf66ad84d1653ba342b53a3fcd949fa24bb4f2e5fdde7f1ac44046da5",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 1250
+}

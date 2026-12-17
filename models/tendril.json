@@ -1,0 +1,46 @@
+{
+  "name": "tendril",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "597eb60bf851e8ae05caf481e2f7f08e22e3383e02c4b63545ddc3d66c4b5431",
+  "selected_step": 6000,
+  "w1_initial": 0.445938,
+  "w1": 0.015497,
+  "mean_prior_change": 0.066133,
+  "reference": [
+    [
+      0.9464297294616699,
+      -0.6963826417922974
+    ],
+    [
+      -0.6130303740501404,
+      -0.6183143854141235
+    ],
+    [
+      0.323804646730423,
+      -0.10409414768218994
+    ],
+    [
+      0.4790495038032532,
+      -0.45376938581466675
+    ],
+    [
+      -0.49754977226257324,
+      0.40795689821243286
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2300,
+  "calibration_mean_shift": 0.0081816,
+  "before_calibration": "bdac68d31e72084509a248f58ad761b27f0e26efe070c00d1fe9bab5301aa259",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2300
+}

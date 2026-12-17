@@ -1,0 +1,1293 @@
+{
+  "before": 16393,
+  "target": 17004,
+  "hand": 18,
+  "added": 15242,
+  "by_kind": {
+    "amethyst_block": 458,
+    "calcite": 434,
+    "coal_ore": 358,
+    "copper_ore": 414,
+    "deepslate": 5529,
+    "deepslate_diamond_ore": 364,
+    "granite": 1293,
+    "moss_block": 844,
+    "nether_quartz_ore": 151,
+    "raw_gold_block": 7,
+    "rooted_dirt": 961,
+    "shroomlight": 63,
+    "stone": 4049,
+    "warped_stem": 44,
+    "warped_wart_block": 273
+  },
+  "roofed": 72,
+  "expected_after": 1151,
+  "camera": [
+    -60,
+    141,
+    -52,
+    1,
+    92,
+    -9
+  ],
+  "events": [
+    {
+      "frame": 0,
+      "ticks": 14439,
+      "cut": 1762,
+      "trips": 459,
+      "inflight": 0,
+      "active": 2,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 10,
+      "ticks": 14639,
+      "cut": 1913,
+      "trips": 491,
+      "inflight": 29,
+      "active": 10,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 20,
+      "ticks": 14839,
+      "cut": 2046,
+      "trips": 531,
+      "inflight": 2,
+      "active": 8,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 30,
+      "ticks": 15039,
+      "cut": 2206,
+      "trips": 570,
+      "inflight": 8,
+      "active": 3,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 40,
+      "ticks": 15239,
+      "cut": 2335,
+      "trips": 608,
+      "inflight": 0,
+      "active": 5,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 50,
+      "ticks": 15439,
+      "cut": 2454,
+      "trips": 638,
+      "inflight": 8,
+      "active": 8,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 60,
+      "ticks": 15639,
+      "cut": 2607,
+      "trips": 674,
+      "inflight": 22,
+      "active": 6,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 70,
+      "ticks": 15839,
+      "cut": 2758,
+      "trips": 711,
+      "inflight": 27,
+      "active": 9,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 80,
+      "ticks": 16039,
+      "cut": 2914,
+      "trips": 750,
+      "inflight": 35,
+      "active": 10,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 90,
+      "ticks": 16239,
+      "cut": 3070,
+      "trips": 790,
+      "inflight": 36,
+      "active": 10,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 100,
+      "ticks": 16439,
+      "cut": 3209,
+      "trips": 830,
+      "inflight": 15,
+      "active": 10,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 110,
+      "ticks": 16639,
+      "cut": 3341,
+      "trips": 871,
+      "inflight": 8,
+      "active": 5,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 120,
+      "ticks": 16839,
+      "cut": 3498,
+      "trips": 906,
+      "inflight": 33,
+      "active": 9,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 130,
+      "ticks": 17039,
+      "cut": 3636,
+      "trips": 946,
+      "inflight": 24,
+      "active": 10,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 140,
+      "ticks": 17239,
+      "cut": 3779,
+      "trips": 986,
+      "inflight": 7,
+      "active": 9,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 150,
+      "ticks": 17439,
+      "cut": 3914,
+      "trips": 1022,
+      "inflight": 15,
+      "active": 8,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 160,
+      "ticks": 17639,
+      "cut": 4051,
+      "trips": 1054,
+      "inflight": 29,
+      "active": 10,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 170,
+      "ticks": 17839,
+      "cut": 4192,
+      "trips": 1094,
+      "inflight": 10,
+      "active": 10,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 180,
+      "ticks": 18039,
+      "cut": 4334,
+      "trips": 1134,
+      "inflight": 15,
+      "active": 9,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 190,
+      "ticks": 18239,
+      "cut": 4482,
+      "trips": 1168,
+      "inflight": 36,
+      "active": 10,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 200,
+      "ticks": 18439,
+      "cut": 4634,
+      "trips": 1208,
+      "inflight": 28,
+      "active": 10,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 210,
+      "ticks": 18639,
+      "cut": 4752,
+      "trips": 1245,
+      "inflight": 12,
+      "active": 6,
+      "gems": 1,
+      "stolen": 0
+    },
+    {
+      "frame": 220,
+      "ticks": 18839,
+      "cut": 4870,
+      "trips": 1270,
+      "inflight": 34,
+      "active": 10,
+      "gems": 2,
+      "stolen": 0
+    },
+    {
+      "frame": 230,
+      "ticks": 19039,
+      "cut": 4994,
+      "trips": 1310,
+      "inflight": 9,
+      "active": 5,
+      "gems": 2,
+      "stolen": 0
+    },
+    {
+      "frame": 240,
+      "ticks": 19239,
+      "cut": 5118,
+      "trips": 1347,
+      "inflight": 8,
+      "active": 6,
+      "gems": 2,
+      "stolen": 0
+    },
+    {
+      "frame": 250,
+      "ticks": 19439,
+      "cut": 5252,
+      "trips": 1376,
+      "inflight": 30,
+      "active": 10,
+      "gems": 2,
+      "stolen": 0
+    },
+    {
+      "frame": 260,
+      "ticks": 19639,
+      "cut": 5381,
+      "trips": 1417,
+      "inflight": 0,
+      "active": 9,
+      "gems": 2,
+      "stolen": 0
+    },
+    {
+      "frame": 270,
+      "ticks": 19839,
+      "cut": 5519,
+      "trips": 1451,
+      "inflight": 10,
+      "active": 3,
+      "gems": 3,
+      "stolen": 0,
+      "solids": 12636
+    },
+    {
+      "frame": 280,
+      "ticks": 20039,
+      "cut": 5630,
+      "trips": 1473,
+      "inflight": 37,
+      "active": 10,
+      "gems": 3,
+      "stolen": 0
+    },
+    {
+      "frame": 290,
+      "ticks": 20239,
+      "cut": 5760,
+      "trips": 1513,
+      "inflight": 12,
+      "active": 6,
+      "gems": 4,
+      "stolen": 0
+    },
+    {
+      "frame": 300,
+      "ticks": 20439,
+      "cut": 5876,
+      "trips": 1536,
+      "inflight": 38,
+      "active": 10,
+      "gems": 4,
+      "stolen": 0
+    },
+    {
+      "frame": 310,
+      "ticks": 20639,
+      "cut": 6027,
+      "trips": 1576,
+      "inflight": 29,
+      "active": 10,
+      "gems": 4,
+      "stolen": 0
+    },
+    {
+      "frame": 320,
+      "ticks": 20839,
+      "cut": 6157,
+      "trips": 1615,
+      "inflight": 8,
+      "active": 10,
+      "gems": 4,
+      "stolen": 0
+    },
+    {
+      "frame": 330,
+      "ticks": 21039,
+      "cut": 6301,
+      "trips": 1655,
+      "inflight": 6,
+      "active": 9,
+      "gems": 4,
+      "stolen": 0
+    },
+    {
+      "frame": 340,
+      "ticks": 21239,
+      "cut": 6454,
+      "trips": 1694,
+      "inflight": 3,
+      "active": 9,
+      "gems": 4,
+      "stolen": 0
+    },
+    {
+      "frame": 350,
+      "ticks": 21439,
+      "cut": 6605,
+      "trips": 1728,
+      "inflight": 28,
+      "active": 8,
+      "gems": 4,
+      "stolen": 0
+    },
+    {
+      "frame": 360,
+      "ticks": 21639,
+      "cut": 6743,
+      "trips": 1772,
+      "inflight": 8,
+      "active": 3,
+      "gems": 4,
+      "stolen": 0
+    },
+    {
+      "frame": 370,
+      "ticks": 21839,
+      "cut": 6903,
+      "trips": 1805,
+      "inflight": 36,
+      "active": 9,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 380,
+      "ticks": 22039,
+      "cut": 7056,
+      "trips": 1844,
+      "inflight": 35,
+      "active": 10,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 390,
+      "ticks": 22239,
+      "cut": 7199,
+      "trips": 1884,
+      "inflight": 32,
+      "active": 9,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 400,
+      "ticks": 22439,
+      "cut": 7337,
+      "trips": 1924,
+      "inflight": 12,
+      "active": 6,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 410,
+      "ticks": 22639,
+      "cut": 7490,
+      "trips": 1962,
+      "inflight": 28,
+      "active": 8,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 420,
+      "ticks": 22839,
+      "cut": 7638,
+      "trips": 2000,
+      "inflight": 26,
+      "active": 10,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 430,
+      "ticks": 23039,
+      "cut": 7729,
+      "trips": 2030,
+      "inflight": 7,
+      "active": 10,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 440,
+      "ticks": 23239,
+      "cut": 7877,
+      "trips": 2070,
+      "inflight": 7,
+      "active": 3,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 450,
+      "ticks": 23439,
+      "cut": 7985,
+      "trips": 2099,
+      "inflight": 4,
+      "active": 10,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 460,
+      "ticks": 23639,
+      "cut": 8142,
+      "trips": 2132,
+      "inflight": 34,
+      "active": 10,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 470,
+      "ticks": 23839,
+      "cut": 8285,
+      "trips": 2172,
+      "inflight": 17,
+      "active": 8,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 480,
+      "ticks": 24039,
+      "cut": 8354,
+      "trips": 2196,
+      "inflight": 7,
+      "active": 3,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 490,
+      "ticks": 24239,
+      "cut": 8428,
+      "trips": 2216,
+      "inflight": 6,
+      "active": 4,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 500,
+      "ticks": 24439,
+      "cut": 8563,
+      "trips": 2252,
+      "inflight": 3,
+      "active": 4,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 510,
+      "ticks": 24639,
+      "cut": 8708,
+      "trips": 2291,
+      "inflight": 3,
+      "active": 2,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 520,
+      "ticks": 24839,
+      "cut": 8822,
+      "trips": 2314,
+      "inflight": 32,
+      "active": 8,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 530,
+      "ticks": 25039,
+      "cut": 8964,
+      "trips": 2352,
+      "inflight": 22,
+      "active": 10,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 540,
+      "ticks": 25239,
+      "cut": 9047,
+      "trips": 2384,
+      "inflight": 3,
+      "active": 9,
+      "gems": 5,
+      "stolen": 0,
+      "solids": 9108
+    },
+    {
+      "frame": 550,
+      "ticks": 25439,
+      "cut": 9204,
+      "trips": 2423,
+      "inflight": 4,
+      "active": 7,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 560,
+      "ticks": 25639,
+      "cut": 9356,
+      "trips": 2455,
+      "inflight": 30,
+      "active": 10,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 570,
+      "ticks": 25839,
+      "cut": 9481,
+      "trips": 2495,
+      "inflight": 2,
+      "active": 2,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 580,
+      "ticks": 26039,
+      "cut": 9619,
+      "trips": 2534,
+      "inflight": 4,
+      "active": 2,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 590,
+      "ticks": 26239,
+      "cut": 9776,
+      "trips": 2567,
+      "inflight": 32,
+      "active": 9,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 600,
+      "ticks": 26439,
+      "cut": 9909,
+      "trips": 2609,
+      "inflight": 16,
+      "active": 5,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 610,
+      "ticks": 26639,
+      "cut": 10057,
+      "trips": 2648,
+      "inflight": 20,
+      "active": 5,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 620,
+      "ticks": 26839,
+      "cut": 10216,
+      "trips": 2684,
+      "inflight": 35,
+      "active": 9,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 630,
+      "ticks": 27039,
+      "cut": 10347,
+      "trips": 2726,
+      "inflight": 18,
+      "active": 6,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 640,
+      "ticks": 27239,
+      "cut": 10477,
+      "trips": 2763,
+      "inflight": 7,
+      "active": 10,
+      "gems": 5,
+      "stolen": 0
+    },
+    {
+      "frame": 650,
+      "ticks": 27439,
+      "cut": 10619,
+      "trips": 2803,
+      "inflight": 4,
+      "active": 9,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 660,
+      "ticks": 27639,
+      "cut": 10756,
+      "trips": 2842,
+      "inflight": 3,
+      "active": 10,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 670,
+      "ticks": 27839,
+      "cut": 10907,
+      "trips": 2881,
+      "inflight": 7,
+      "active": 5,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 680,
+      "ticks": 28039,
+      "cut": 11065,
+      "trips": 2917,
+      "inflight": 26,
+      "active": 7,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 690,
+      "ticks": 28239,
+      "cut": 11177,
+      "trips": 2953,
+      "inflight": 9,
+      "active": 3,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 700,
+      "ticks": 28439,
+      "cut": 11288,
+      "trips": 2984,
+      "inflight": 0,
+      "active": 3,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 710,
+      "ticks": 28639,
+      "cut": 11448,
+      "trips": 3019,
+      "inflight": 20,
+      "active": 5,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 720,
+      "ticks": 28839,
+      "cut": 11527,
+      "trips": 3048,
+      "inflight": 3,
+      "active": 4,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 730,
+      "ticks": 29039,
+      "cut": 11608,
+      "trips": 3067,
+      "inflight": 12,
+      "active": 3,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 740,
+      "ticks": 29239,
+      "cut": 11741,
+      "trips": 3099,
+      "inflight": 25,
+      "active": 7,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 750,
+      "ticks": 29439,
+      "cut": 11894,
+      "trips": 3136,
+      "inflight": 30,
+      "active": 10,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 760,
+      "ticks": 29639,
+      "cut": 11961,
+      "trips": 3165,
+      "inflight": 1,
+      "active": 9,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 770,
+      "ticks": 29839,
+      "cut": 12121,
+      "trips": 3205,
+      "inflight": 4,
+      "active": 4,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 780,
+      "ticks": 30039,
+      "cut": 12274,
+      "trips": 3244,
+      "inflight": 7,
+      "active": 2,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 790,
+      "ticks": 30239,
+      "cut": 12428,
+      "trips": 3278,
+      "inflight": 25,
+      "active": 8,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 800,
+      "ticks": 30439,
+      "cut": 12555,
+      "trips": 3320,
+      "inflight": 0,
+      "active": 8,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 810,
+      "ticks": 30639,
+      "cut": 12690,
+      "trips": 3357,
+      "inflight": 6,
+      "active": 9,
+      "gems": 6,
+      "stolen": 0,
+      "pending": [
+        44008,
+        46730,
+        46764
+      ],
+      "solids": 5468
+    },
+    {
+      "frame": 811,
+      "ticks": 30659,
+      "cut": 12720,
+      "trips": 3357,
+      "inflight": 36,
+      "active": 10,
+      "gems": 6,
+      "stolen": 0,
+      "caught_up": 3,
+      "solids": 5435
+    },
+    {
+      "frame": 821,
+      "ticks": 30859,
+      "cut": 12852,
+      "trips": 3399,
+      "inflight": 15,
+      "active": 5,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 831,
+      "ticks": 31059,
+      "cut": 12982,
+      "trips": 3435,
+      "inflight": 11,
+      "active": 10,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 841,
+      "ticks": 31259,
+      "cut": 13122,
+      "trips": 3473,
+      "inflight": 12,
+      "active": 5,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 851,
+      "ticks": 31459,
+      "cut": 13215,
+      "trips": 3498,
+      "inflight": 12,
+      "active": 5,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 861,
+      "ticks": 31659,
+      "cut": 13341,
+      "trips": 3526,
+      "inflight": 34,
+      "active": 10,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 871,
+      "ticks": 31859,
+      "cut": 13491,
+      "trips": 3566,
+      "inflight": 24,
+      "active": 9,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 881,
+      "ticks": 32059,
+      "cut": 13619,
+      "trips": 3605,
+      "inflight": 6,
+      "active": 10,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 891,
+      "ticks": 32259,
+      "cut": 13763,
+      "trips": 3642,
+      "inflight": 18,
+      "active": 9,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 901,
+      "ticks": 32459,
+      "cut": 13895,
+      "trips": 3682,
+      "inflight": 3,
+      "active": 8,
+      "gems": 6,
+      "stolen": 0
+    },
+    {
+      "frame": 911,
+      "ticks": 32659,
+      "cut": 14040,
+      "trips": 3715,
+      "inflight": 24,
+      "active": 10,
+      "gems": 7,
+      "stolen": 0
+    },
+    {
+      "frame": 921,
+      "ticks": 32859,
+      "cut": 14188,
+      "trips": 3754,
+      "inflight": 28,
+      "active": 10,
+      "gems": 7,
+      "stolen": 0
+    },
+    {
+      "frame": 931,
+      "ticks": 33059,
+      "cut": 14333,
+      "trips": 3794,
+      "inflight": 13,
+      "active": 9,
+      "gems": 7,
+      "stolen": 0
+    },
+    {
+      "frame": 941,
+      "ticks": 33259,
+      "cut": 14469,
+      "trips": 3834,
+      "inflight": 3,
+      "active": 8,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 951,
+      "ticks": 33459,
+      "cut": 14617,
+      "trips": 3869,
+      "inflight": 23,
+      "active": 10,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 961,
+      "ticks": 33659,
+      "cut": 14757,
+      "trips": 3909,
+      "inflight": 3,
+      "active": 6,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 971,
+      "ticks": 33859,
+      "cut": 14852,
+      "trips": 3936,
+      "inflight": 5,
+      "active": 8,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 981,
+      "ticks": 34059,
+      "cut": 14988,
+      "trips": 3974,
+      "inflight": 7,
+      "active": 3,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 991,
+      "ticks": 34259,
+      "cut": 15053,
+      "trips": 3991,
+      "inflight": 4,
+      "active": 3,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1001,
+      "ticks": 34459,
+      "cut": 15176,
+      "trips": 4021,
+      "inflight": 17,
+      "active": 9,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1011,
+      "ticks": 34659,
+      "cut": 15322,
+      "trips": 4060,
+      "inflight": 7,
+      "active": 5,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1021,
+      "ticks": 34859,
+      "cut": 15470,
+      "trips": 4094,
+      "inflight": 30,
+      "active": 10,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1031,
+      "ticks": 35059,
+      "cut": 15603,
+      "trips": 4135,
+      "inflight": 6,
+      "active": 5,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1041,
+      "ticks": 35259,
+      "cut": 15752,
+      "trips": 4168,
+      "inflight": 34,
+      "active": 10,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1051,
+      "ticks": 35459,
+      "cut": 15883,
+      "trips": 4212,
+      "inflight": 4,
+      "active": 2,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1061,
+      "ticks": 35659,
+      "cut": 16015,
+      "trips": 4247,
+      "inflight": 5,
+      "active": 9,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1071,
+      "ticks": 35859,
+      "cut": 16170,
+      "trips": 4286,
+      "inflight": 4,
+      "active": 8,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1081,
+      "ticks": 36059,
+      "cut": 16294,
+      "trips": 4315,
+      "inflight": 20,
+      "active": 7,
+      "gems": 8,
+      "stolen": 0,
+      "solids": 1861
+    },
+    {
+      "frame": 1091,
+      "ticks": 36259,
+      "cut": 16388,
+      "trips": 4344,
+      "inflight": 8,
+      "active": 6,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1101,
+      "ticks": 36459,
+      "cut": 16520,
+      "trips": 4377,
+      "inflight": 9,
+      "active": 4,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1111,
+      "ticks": 36659,
+      "cut": 16665,
+      "trips": 4411,
+      "inflight": 22,
+      "active": 9,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1121,
+      "ticks": 36859,
+      "cut": 16799,
+      "trips": 4449,
+      "inflight": 8,
+      "active": 9,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1124,
+      "ticks": 36919,
+      "cut": 16847,
+      "trips": 4460,
+      "inflight": 12,
+      "active": 7,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1127,
+      "ticks": 36979,
+      "cut": 16881,
+      "trips": 4473,
+      "inflight": 8,
+      "active": 5,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1130,
+      "ticks": 37039,
+      "cut": 16926,
+      "trips": 4483,
+      "inflight": 13,
+      "active": 9,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1133,
+      "ticks": 37099,
+      "cut": 16966,
+      "trips": 4494,
+      "inflight": 9,
+      "active": 5,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1136,
+      "ticks": 37159,
+      "cut": 16975,
+      "trips": 4500,
+      "inflight": 3,
+      "active": 1,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1139,
+      "ticks": 37219,
+      "cut": 16984,
+      "trips": 4502,
+      "inflight": 4,
+      "active": 1,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1142,
+      "ticks": 37279,
+      "cut": 16991,
+      "trips": 4504,
+      "inflight": 4,
+      "active": 2,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1145,
+      "ticks": 37339,
+      "cut": 16999,
+      "trips": 4506,
+      "inflight": 4,
+      "active": 2,
+      "gems": 8,
+      "stolen": 0
+    },
+    {
+      "frame": 1148,
+      "ticks": 37399,
+      "cut": 17004,
+      "trips": 4509,
+      "inflight": 0,
+      "active": 0,
+      "gems": 8,
+      "stolen": 0,
+      "solids": 1151
+    },
+    {
+      "frame": 1178,
+      "ticks": 37999,
+      "cut": 17004,
+      "trips": 4509,
+      "inflight": 0,
+      "active": 0,
+      "gems": 8,
+      "stolen": 0
+    }
+  ],
+  "after": 1151,
+  "depleted_at": 1148,
+  "stable_for": 30,
+  "total": 1178,
+  "deliveries": 4050,
+  "stolen": 0
+}

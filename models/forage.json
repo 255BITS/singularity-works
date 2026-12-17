@@ -1,0 +1,46 @@
+{
+  "name": "forage",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "ef513a7a7ae61259c9236e3de5147153ba202ef5d857758f1faa3fafe8ffea8c",
+  "selected_step": 6000,
+  "w1_initial": 0.525669,
+  "w1": 0.012056,
+  "mean_prior_change": 0.140855,
+  "reference": [
+    [
+      0.9304236769676208,
+      -0.33788615465164185
+    ],
+    [
+      -0.31616008281707764,
+      -0.954815149307251
+    ],
+    [
+      -0.3555809259414673,
+      -0.8863562345504761
+    ],
+    [
+      -0.21590198576450348,
+      -0.9137506484985352
+    ],
+    [
+      -0.9294242858886719,
+      0.2885730266571045
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2300,
+  "calibration_mean_shift": 0.0080069,
+  "before_calibration": "6a6fb9543567a42fcdb957847cf11ce0a850044f1b023ebac4dd765b794ea727",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2300
+}

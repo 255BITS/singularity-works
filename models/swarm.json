@@ -1,0 +1,46 @@
+{
+  "name": "swarm",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "5252feaa2bdcf0691d607faa84981a5ebdb68e530a1d61ff433d0416a78900f6",
+  "selected_step": 4900,
+  "w1_initial": 0.425687,
+  "w1": 0.011294,
+  "mean_prior_change": 0.13611,
+  "reference": [
+    [
+      0.8238319754600525,
+      0.7514985203742981
+    ],
+    [
+      -0.2174243927001953,
+      -0.7613991498947144
+    ],
+    [
+      0.2903178632259369,
+      -0.18336163461208344
+    ],
+    [
+      0.17559893429279327,
+      -0.4165158271789551
+    ],
+    [
+      -1.032893180847168,
+      0.7508938908576965
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2300,
+  "calibration_mean_shift": 0.0108503,
+  "before_calibration": "26526e50d58ced4309a41d873337e3e63fee60999362a30477e6d00b96eba273",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2300
+}

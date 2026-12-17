@@ -1,0 +1,8 @@
+/target
+/.horizon
+/sdk
+/mod.wasm
+__pycache__/
+.venv/
+*.tmp
+/dist/

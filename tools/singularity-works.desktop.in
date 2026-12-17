@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Singularity Works
+Comment=Grow a smiling shoggoth and build a one-block factory in the stars
+Exec=@HOME@/.local/bin/singularity-works
+TryExec=@HOME@/.local/bin/singularity-works
+Icon=@HOME@/.local/share/icons/hicolor/512x512/apps/singularity-works.png
+Terminal=false
+Categories=Game;
+StartupNotify=false
+StartupWMClass=horizon

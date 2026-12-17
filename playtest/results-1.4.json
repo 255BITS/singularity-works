@@ -1,0 +1,353 @@
+{
+  "title": "Singularity Works 1.4.0 · Hunger",
+  "platform": "Bazzite / Radeon 760M / Gamescope headless",
+  "horizon": "nightly-2026-12-13-7ec3f5b",
+  "game_sha256": "9d42590dc9b3d65b3900ec07e698e94a25159522136dbce10499337b2fd0b38e",
+  "mod_sha256": "6dfcf2ce305c9604389b9f9c7948616bd33ef5a9ea68231517f57d6aac3201bb",
+  "controller": "Horizon virtual Xbox gamepad. AllClear uses stick aim. Real-time samples use fixed headings.",
+  "real_time": {
+    "size": [
+      3840,
+      2160
+    ],
+    "resolution_percent": 100,
+    "cap_hz": 60,
+    "vertical_fov": 59,
+    "samples": [
+      {
+        "sample": "ShipStart",
+        "frames": 301,
+        "seconds": 5.0027,
+        "avg_fps": 60.1676,
+        "low_1pct_fps": 59.3572,
+        "p99_ms": 16.7932
+      },
+      {
+        "sample": "ShipAutomatic",
+        "frames": 301,
+        "seconds": 5.0164,
+        "avg_fps": 60.0037,
+        "low_1pct_fps": 59.2075,
+        "p99_ms": 16.869
+      },
+      {
+        "sample": "ShipFirstFlight",
+        "frames": 300,
+        "seconds": 4.9863,
+        "avg_fps": 60.1652,
+        "low_1pct_fps": 59.4776,
+        "p99_ms": 16.7939
+      },
+      {
+        "sample": "ShipSiphon",
+        "frames": 300,
+        "seconds": 5.0018,
+        "avg_fps": 59.9789,
+        "low_1pct_fps": 58.7462,
+        "p99_ms": 16.8874
+      },
+      {
+        "sample": "ShipOrbit",
+        "frames": 301,
+        "seconds": 5.0038,
+        "avg_fps": 60.1543,
+        "low_1pct_fps": 59.0776,
+        "p99_ms": 16.8172
+      },
+      {
+        "sample": "FinalOrbit",
+        "frames": 300,
+        "seconds": 4.9884,
+        "avg_fps": 60.139,
+        "low_1pct_fps": 58.5381,
+        "p99_ms": 16.8481
+      },
+      {
+        "sample": "FinalHome",
+        "frames": 301,
+        "seconds": 5.0165,
+        "avg_fps": 60.0015,
+        "low_1pct_fps": 59.3612,
+        "p99_ms": 16.8397
+      }
+    ],
+    "stream_latency_measured": false
+  },
+  "campaign": {
+    "name": "AllClear",
+    "checkpoints": 44,
+    "frames": 12206,
+    "ticks": 12206,
+    "fps": 20,
+    "first_drone": {
+      "position": [
+        2,
+        97,
+        -18
+      ],
+      "before": "shroomlight",
+      "after": "air"
+    },
+    "lift": {
+      "label": "Lift",
+      "frame": 3236,
+      "tick": 3324,
+      "position": [
+        0.5,
+        225.0,
+        44.5
+      ],
+      "mass": 1036,
+      "level": 10,
+      "inventory": {
+        "diamond_pickaxe": 1
+      },
+      "hand": 16,
+      "cut": 806,
+      "drones": 10,
+      "carried": 10,
+      "trips": 206,
+      "flight": 22,
+      "sky": 0,
+      "wish": 4,
+      "credits": 0,
+      "swallowed": 967,
+      "bought": 10,
+      "gifts": 4,
+      "pulled": 12,
+      "loose": 0,
+      "mined": 782,
+      "torn": 169,
+      "pleased": 68
+    },
+    "end": {
+      "rush": 20,
+      "pull": 20,
+      "rescue": 30,
+      "smile": 20,
+      "links": 11,
+      "rescues": 55,
+      "smiles": 46,
+      "keepsakes": 9,
+      "endings": 2
+    },
+    "home": {
+      "label": "Back at the nest",
+      "frame": 12206,
+      "tick": 12294,
+      "position": [
+        -3.5,
+        97.0,
+        -10.5
+      ],
+      "mass": 1073,
+      "level": 10,
+      "inventory": {
+        "diamond_pickaxe": 1
+      },
+      "hand": 16,
+      "cut": 831,
+      "drones": 10,
+      "carried": 23,
+      "trips": 213,
+      "flight": 17,
+      "sky": 8,
+      "wish": 3,
+      "credits": 0,
+      "swallowed": 1001,
+      "bought": 10,
+      "gifts": 4,
+      "pulled": 12,
+      "loose": 0,
+      "mined": 807,
+      "torn": 178,
+      "pleased": 71
+    }
+  },
+  "resumed": {
+    "sessions": [
+      "Ship",
+      "Across",
+      "Final"
+    ],
+    "first_drone": {
+      "position": [
+        3,
+        98,
+        -17
+      ],
+      "before": "coal_ore",
+      "after": "air"
+    },
+    "lift": {
+      "label": "Lift",
+      "frame": 2455,
+      "tick": 3072,
+      "position": [
+        0.5,
+        225.0,
+        44.5
+      ],
+      "mass": 1035,
+      "level": 10,
+      "inventory": {
+        "diamond_pickaxe": 1
+      },
+      "hand": 16,
+      "cut": 807,
+      "drones": 10,
+      "carried": 3,
+      "trips": 209,
+      "flight": 35,
+      "sky": 0,
+      "wish": 4,
+      "credits": 0,
+      "swallowed": 959,
+      "bought": 10,
+      "gifts": 4,
+      "pulled": 12,
+      "loose": 0,
+      "mined": 779,
+      "torn": 164,
+      "pleased": 75
+    },
+    "end": {
+      "rush": 23,
+      "pull": 20,
+      "rescue": 27,
+      "smile": 20,
+      "links": 13,
+      "rescues": 55,
+      "smiles": 46,
+      "keepsakes": 9,
+      "endings": 2
+    },
+    "home": {
+      "label": "After home benchmark",
+      "frame": 1232,
+      "tick": 12232,
+      "position": [
+        -3.5,
+        97.0,
+        -10.5
+      ],
+      "mass": 1303,
+      "level": 10,
+      "inventory": {
+        "diamond_pickaxe": 1
+      },
+      "hand": 16,
+      "cut": 964,
+      "drones": 10,
+      "carried": 16,
+      "trips": 248,
+      "flight": 14,
+      "sky": 8,
+      "wish": 2,
+      "credits": 0,
+      "swallowed": 1216,
+      "bought": 10,
+      "gifts": 4,
+      "pulled": 12,
+      "loose": 0,
+      "mined": 948,
+      "torn": 252,
+      "pleased": 86
+    }
+  },
+  "tests": {
+    "passed": 78,
+    "failed": 0,
+    "optional": 2,
+    "terrain_cleared": 16994,
+    "largest_exhaustion_save_bytes": 23438,
+    "stress_save_bytes": 46460,
+    "largest_orbit_haul": 512,
+    "peak_cove_quads": 4027,
+    "peak_orbit_quads": 3735
+  },
+  "models": {
+    "n": 32,
+    "upstream_revision": "03ab6ad137bbc519f9ebe3217d55690718a15888",
+    "gan_steps_per_model": 6000,
+    "candidates": 1920,
+    "calibration_steps": [
+      1800,
+      1200,
+      2400
+    ],
+    "holdout_per_model": 786432,
+    "metric": "mean projected 1-Wasserstein distance after clamping to ±1.15",
+    "returning": {
+      "test_before": 0.00508932,
+      "test_gan": 0.02078883,
+      "test_after": 0.00156761
+    },
+    "new": {
+      "test_before": 0.03729908,
+      "test_gan": 0.02159556,
+      "test_after": 0.00145499
+    },
+    "improved": 32,
+    "rows_checked": 49152,
+    "max_component_error": 5.961e-07,
+    "viewer_cases": 118,
+    "prospector": {
+      "paired": 2400,
+      "changed": 1197,
+      "eligible": 240,
+      "context": 218,
+      "unconditioned": 129
+    },
+    "forage": {
+      "stack_order": [
+        "copper_ore",
+        "nether_quartz_ore",
+        "stone",
+        "coal_ore"
+      ],
+      "counts": [
+        3,
+        26,
+        2,
+        1
+      ],
+      "held": "stone",
+      "wanted": "copper_ore",
+      "early": [
+        1750,
+        172,
+        72,
+        54
+      ],
+      "late": [
+        506,
+        476,
+        515,
+        551
+      ]
+    }
+  },
+  "video": {
+    "Hunger": {
+      "frames": 2427,
+      "seconds": 80.9,
+      "fps": 30,
+      "codec": "h264",
+      "chapters": 0,
+      "audio": "aac",
+      "audio_hz": 48000,
+      "source": "Horizon exports and offline mix of the in-game cue records"
+    },
+    "Orbit": {
+      "frames": 4085,
+      "seconds": 136.167,
+      "fps": 30,
+      "codec": "h264",
+      "chapters": 18,
+      "audio": "aac",
+      "audio_hz": 48000,
+      "source": "Horizon exports and offline mix of the in-game cue records"
+    }
+  }
+}

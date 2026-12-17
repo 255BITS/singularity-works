@@ -1,0 +1,161 @@
+{
+  "horizon": "nightly-2026-12-13-7ec3f5b",
+  "gpu": "AMD Radeon 760M",
+  "platform": "Bazzite",
+  "input": "Horizon virtual Xbox controller",
+  "game": "Singularity Works 1.3.0",
+  "instance_zip_sha256": "547026a4f73c21a24de197f4abc0623874b73ab3b13c628ae5d709d7fb134bc3",
+  "hmod_sha256": "c25995cbce6d72a111cb55b8c5f4dd9a6b34e70086fb33565a49d93f6d63cad3",
+  "native_rendering": {
+    "size": [
+      3840,
+      2160
+    ],
+    "frame_cap_hz": 60,
+    "frame_generation": false,
+    "vertical_fov_degrees": 59,
+    "gui_scale": 7,
+    "first_drone": {
+      "seconds": 15.01653416633606,
+      "frames": 901,
+      "avg_fps": 60.00052941775701,
+      "low_1pct_fps": 59.627120777559995,
+      "low_01pct_fps": 59.4318309345056,
+      "p50_ms": 16.669771194458008,
+      "p95_ms": 16.72057342529297,
+      "p99_ms": 16.748485565185547,
+      "max_ms": 16.826000213623047
+    },
+    "little_blue": {
+      "seconds": 17.016633600234986,
+      "frames": 1021,
+      "avg_fps": 60.0001165909749,
+      "low_1pct_fps": 59.68459797659066,
+      "low_01pct_fps": 59.480117354246126,
+      "p50_ms": 16.666213989257812,
+      "p95_ms": 16.692222595214844,
+      "p99_ms": 16.7291316986084,
+      "max_ms": 16.84733009338379
+    },
+    "everything": {
+      "seconds": 33.01663003730774,
+      "frames": 1981,
+      "avg_fps": 60.000066565289465,
+      "low_1pct_fps": 59.6847156444301,
+      "low_01pct_fps": 59.56905692173517,
+      "p50_ms": 16.66343116760254,
+      "p95_ms": 16.704025268554688,
+      "p99_ms": 16.7369441986084,
+      "max_ms": 16.78862190246582
+    },
+    "last_512_and_gate": {
+      "seconds": 11.01652780532837,
+      "frames": 661,
+      "avg_fps": 60.000756289136206,
+      "low_1pct_fps": 59.59271915244649,
+      "low_01pct_fps": 58.96930365477457,
+      "p50_ms": 16.665822982788086,
+      "p95_ms": 16.707191467285156,
+      "p99_ms": 16.73671531677246,
+      "max_ms": 16.957975387573242
+    },
+    "host": "Headless Gamescope with the Horizon bench command, excluding Steam Link"
+  },
+  "tests": {
+    "passed": 66,
+    "failed": 0,
+    "optional_renderers": 2
+  },
+  "quads": {
+    "limit": 4096,
+    "dock": 3573,
+    "quarry": 3948,
+    "space": 4015
+  },
+  "campaign": {
+    "seconds": 703.7,
+    "hand": 18,
+    "taps": 10,
+    "ending": 3,
+    "physical": 9207,
+    "keepsakes": 9,
+    "landed": true
+  },
+  "first_flight": {
+    "hand": 18,
+    "minerals": 10,
+    "start_ore": 18,
+    "cost": 22,
+    "first_ore": 0,
+    "first_paid": 8,
+    "feeds": 2,
+    "trips": 4,
+    "rig": {
+      "levels": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "route": 0,
+      "auto": true
+    }
+  },
+  "twin_hold": {
+    "samples": 4,
+    "hold": 8,
+    "hand": 22,
+    "unloaded": 1,
+    "proceeds": 11
+  },
+  "orbit_restart": {
+    "layer": 2,
+    "step": 7,
+    "load": 128,
+    "cut_before_exit": 33,
+    "removed_at_exit": 160,
+    "round_after_reload": 8,
+    "removed_after": 255,
+    "home_unchanged": 585,
+    "drones": 6
+  },
+  "exhausted": {
+    "hand": 18,
+    "target": 17004,
+    "after": 1151,
+    "added": 15242,
+    "depleted_at": 1148,
+    "stable_for": 30,
+    "deliveries": 4050,
+    "roofed": 72
+  },
+  "reopened": {
+    "blocks": 1151,
+    "cut": 17004,
+    "trips": 4509,
+    "gems": 8,
+    "remaining": 72,
+    "strikes_prior": 10,
+    "ore_prior": 6442450944,
+    "strikes_after": 13,
+    "ore_after": 40802189312
+  },
+  "workshop_migration": {
+    "source": "1.2.0",
+    "controller_return_held_seconds": 1.15,
+    "second_slot_hand": 3,
+    "second_slot_samples": 2,
+    "compared_prior_quarry": true,
+    "compared_prior_gameplay_fields": true,
+    "regression": "RT carryover prevented",
+    "bought_copper_mill": true
+  },
+  "models": {
+    "generators": 24,
+    "bytes": 412032,
+    "training": "ParticleGAN and distribution calibration",
+    "projected_error_short": 0.0420272,
+    "projected_error_adversarial": 0.0216816,
+    "projected_error_calibrated": 0.0060571
+  }
+}

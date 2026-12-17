@@ -1,0 +1,46 @@
+{
+  "name": "lattice",
+  "recipe": "unified_v20",
+  "trained_steps": 2400,
+  "batch_size": 64,
+  "sha256": "3e8fa1125e615b9f4d14a103c76acfbaa04f1eb454be01170f8fa8cc74770c8f",
+  "selected_step": 2400,
+  "w1_initial": 0.462149,
+  "w1": 0.013283,
+  "mean_prior_change": 0.19078,
+  "reference": [
+    [
+      1.0036706924438477,
+      -0.04178982973098755
+    ],
+    [
+      -0.439903199672699,
+      -0.8833976984024048
+    ],
+    [
+      -0.30873990058898926,
+      -0.43016186356544495
+    ],
+    [
+      -0.4488304853439331,
+      -0.7802363634109497
+    ],
+    [
+      -0.4690903425216675,
+      0.9345693588256836
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "before_calibration": "08014bbccae10b0df153728afdddddd3fcfee962ebb015cd54fde23181735bc7",
+  "calibration_mean_shift": 0.0082001,
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "previous",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

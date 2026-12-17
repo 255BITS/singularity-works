@@ -1,0 +1,46 @@
+{
+  "name": "pull",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "84a2107478a20bcc08ed16edcee23b0195c765af44beda5b6110cad9980ceb4a",
+  "selected_step": 4200,
+  "w1_initial": 0.462439,
+  "w1": 0.007247,
+  "mean_prior_change": 0.103065,
+  "reference": [
+    [
+      0.9210349321365356,
+      0.6893641948699951
+    ],
+    [
+      -0.8791055679321289,
+      -0.8832982778549194
+    ],
+    [
+      -0.2564943730831146,
+      -0.20998819172382355
+    ],
+    [
+      -0.3320159614086151,
+      -0.37359899282455444
+    ],
+    [
+      -0.3567027747631073,
+      0.3622233271598816
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2150,
+  "calibration_mean_shift": 0.0105451,
+  "before_calibration": "ae78b66e1712722ee1d3dc697564d230c6a6776e4d53a32e907e4ac4d68aa23a",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2150
+}

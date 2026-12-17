@@ -1,0 +1,46 @@
+{
+  "name": "dentition",
+  "recipe": "unified_v20",
+  "trained_steps": 2400,
+  "batch_size": 64,
+  "sha256": "9034510fff2b4e54eac0c34852585e94d7a8c0bd6c3eb75334cdefb0c920ef8f",
+  "selected_step": 2400,
+  "w1_initial": 0.457505,
+  "w1": 0.007748,
+  "mean_prior_change": 0.082632,
+  "reference": [
+    [
+      0.8438223004341125,
+      -0.39286619424819946
+    ],
+    [
+      -0.17699703574180603,
+      -0.7909566164016724
+    ],
+    [
+      -0.0693524181842804,
+      -0.6527612209320068
+    ],
+    [
+      0.1464463770389557,
+      -0.7409988641738892
+    ],
+    [
+      -0.37360668182373047,
+      0.8156082630157471
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2200,
+  "before_calibration": "55fbdc9997f04434e4ec47f9ee8ab5f404d400c94026c7c2c542e0c66ab5fc33",
+  "calibration_mean_shift": 0.0097757,
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "previous",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2200
+}

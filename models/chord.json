@@ -1,0 +1,46 @@
+{
+  "name": "chord",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "36f973782df7a70fa3ab66563fb9ba9dc254fcaada53e48dfb8cb4ec61141843",
+  "selected_step": 6000,
+  "w1_initial": 0.510855,
+  "w1": 0.017206,
+  "mean_prior_change": 0.17665,
+  "reference": [
+    [
+      0.9263027906417847,
+      -0.06666911393404007
+    ],
+    [
+      0.024859845638275146,
+      -0.9160728454589844
+    ],
+    [
+      0.3875979781150818,
+      -0.44945716857910156
+    ],
+    [
+      -0.023316681385040283,
+      -0.8444226384162903
+    ],
+    [
+      -0.389481782913208,
+      0.47651299834251404
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "calibration_mean_shift": 0.0090302,
+  "before_calibration": "d2fc88bd528f13eab4c93749a3ded873843b4b245d8fedb9c9efe97a1b72ad1f",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

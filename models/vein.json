@@ -1,0 +1,46 @@
+{
+  "name": "vein",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "962635ea06a39e5213edc30b99395b028e22aa891fd1be740227525087682767",
+  "selected_step": 1500,
+  "w1_initial": 0.345382,
+  "w1": 0.013342,
+  "mean_prior_change": 0.111052,
+  "reference": [
+    [
+      0.8845286965370178,
+      0.19131430983543396
+    ],
+    [
+      -0.45806390047073364,
+      -0.42598509788513184
+    ],
+    [
+      -0.014340519905090332,
+      -0.18180471658706665
+    ],
+    [
+      -0.1910673975944519,
+      -0.3710457980632782
+    ],
+    [
+      -0.0895564928650856,
+      0.27994856238365173
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2300,
+  "calibration_mean_shift": 0.0071616,
+  "before_calibration": "d00cb3549ad06b44370c51b2d5212fbf8f3987482b18a2c204c66ed84c26aa6e",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2300
+}

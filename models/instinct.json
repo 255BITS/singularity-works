@@ -1,0 +1,46 @@
+{
+  "name": "instinct",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "bdc8de35b4e602d32b04d69fb2740b57099c58efadec31a306f9cc8be65df874",
+  "selected_step": 2100,
+  "w1_initial": 0.496521,
+  "w1": 0.009143,
+  "mean_prior_change": 0.150553,
+  "reference": [
+    [
+      0.8560793399810791,
+      0.9024839401245117
+    ],
+    [
+      -0.8961031436920166,
+      -0.8487634658813477
+    ],
+    [
+      -0.36060044169425964,
+      -0.30576491355895996
+    ],
+    [
+      -0.8659788370132446,
+      -0.7509422302246094
+    ],
+    [
+      -0.27396416664123535,
+      1.0040109157562256
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2350,
+  "calibration_mean_shift": 0.0083801,
+  "before_calibration": "faeafd93a298956dac3d02ea83426e82d82086bd83de2363a4158dd4661314b1",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2350
+}

@@ -1,0 +1,46 @@
+{
+  "name": "vortex",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "4b7e84a319134178df481b3f70820813e05b5f2d3bdcd587dff7e5663cd51dc4",
+  "selected_step": 2300,
+  "w1_initial": 0.316551,
+  "w1": 0.0095,
+  "mean_prior_change": 0.161099,
+  "reference": [
+    [
+      0.5833501815795898,
+      -0.1399480253458023
+    ],
+    [
+      -0.0308291744440794,
+      -0.8864096999168396
+    ],
+    [
+      0.0006043296307325363,
+      -0.35020846128463745
+    ],
+    [
+      0.012782173231244087,
+      -0.43330758810043335
+    ],
+    [
+      -0.26659831404685974,
+      0.9101806282997131
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2400,
+  "calibration_mean_shift": 0.0077112,
+  "before_calibration": "936916d02e4852e3e91d2ea4afd0538434d354d39022f42350764fb43960b39f",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2400
+}

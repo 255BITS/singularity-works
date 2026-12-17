@@ -1,0 +1,46 @@
+{
+  "name": "fracture",
+  "recipe": "unified_v20",
+  "trained_steps": 6000,
+  "batch_size": 96,
+  "sha256": "6e5e9e989015fe380e1b4a4c97580c54737e9f6eb3c43cb407081260c86edb4a",
+  "selected_step": 6000,
+  "w1_initial": 0.341747,
+  "w1": 0.007127,
+  "mean_prior_change": 0.064757,
+  "reference": [
+    [
+      0.8470470905303955,
+      0.19191965460777283
+    ],
+    [
+      0.22421889007091522,
+      -0.0956256315112114
+    ],
+    [
+      0.06167461723089218,
+      0.14952397346496582
+    ],
+    [
+      0.32398751378059387,
+      -0.007882635109126568
+    ],
+    [
+      -0.8513443470001221,
+      0.4006732404232025
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2350,
+  "calibration_mean_shift": 0.0081295,
+  "before_calibration": "91e66077b56fdd61cad0fa46d098de14e58219d834f3bf1e9e9b498a43742826",
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "adversarial",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2350
+}

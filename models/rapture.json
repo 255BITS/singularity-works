@@ -1,0 +1,46 @@
+{
+  "name": "rapture",
+  "recipe": "unified_v20",
+  "trained_steps": 2400,
+  "batch_size": 64,
+  "sha256": "6d5219061c833a12891ea68fbaffb5b40ba43f7918879c32587604479880af27",
+  "selected_step": 2400,
+  "w1_initial": 0.480887,
+  "w1": 0.009024,
+  "mean_prior_change": 0.119608,
+  "reference": [
+    [
+      0.9224826693534851,
+      0.7365515232086182
+    ],
+    [
+      -0.27019810676574707,
+      -0.3207700550556183
+    ],
+    [
+      -0.30017590522766113,
+      -0.23269104957580566
+    ],
+    [
+      -0.2937721014022827,
+      -0.2750857472419739
+    ],
+    [
+      -0.9236481785774231,
+      0.7131874561309814
+    ]
+  ],
+  "calibration_steps": 2400,
+  "calibration_selected": 2200,
+  "before_calibration": "d93319cb7d8b08efde589d10d5ebf1f15c96c2f228dada51cc1dfb6ddb02c727",
+  "calibration_mean_shift": 0.0103196,
+  "calibration_data": 1179648,
+  "calibration_axes": 384,
+  "balanced_from": "previous",
+  "balanced_seed": 770533,
+  "continuation_seeds": [
+    1190467,
+    1317811
+  ],
+  "continuation_selected": 2200
+}
